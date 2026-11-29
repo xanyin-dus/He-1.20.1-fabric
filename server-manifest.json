@@ -1,9 +1,9 @@
 {
-  "name": "HE-1.20.1-Fabric",
+  "name": "1.20.1-Fabric",
   "author": "SoggySailor",
   "version": "2.1",
-  "description": "** 仅支持使用HMCL的玩家自动更新，资源由gitee pages上传",
-  "fileApi": "https://xuan__ying.gitee.io/he-1.20.1-fabric",
+  "description": "",
+  "fileApi": "https://xanyin-dus.github.io/He-1.20.1-fabric",
   "files": [
     {
       "path": "config/appleskin.json5",
@@ -374,6 +374,10 @@
       "hash": "d9a9878c8753f2580a0b43eb6afd7c6dfec31902"
     },
     {
+      "path": "emi.json",
+      "hash": "1942b7107bf57b3527ef7be12bfc3a99d6b3035e"
+    },
+    {
       "path": "mods/appleskin-fabric-mc1.20.1-2.5.2.jar",
       "hash": "f859bb13130788ae2dc2e76a9c80c89e4bbbef5f"
     },
@@ -546,6 +550,90 @@
       "hash": "38037defa483b7ee92a979313faf10f27d129174"
     },
     {
+      "path": "resourcepacks/Better-Leaves-9.6.zip",
+      "hash": "fa3a961b82a9f15a4e80b1f7f021bc121649f073"
+    },
+    {
+      "path": "resourcepacks/EBE_1.20.x_v1.1.zip",
+      "hash": "8a27c246bc45d80c3abc4002e06c2ff3b400129b"
+    },
+    {
+      "path": "resourcepacks/FreshAnimations_v1.11.2_1.20+.zip",
+      "hash": "c0f564f3b9c12762923015eefad53edbdbbd3d96"
+    },
+    {
+      "path": "saves/新的世界/advancements/4b2b95db-b2fd-4b53-951c-7cedc79a4d1b.json",
+      "hash": "284d0e40fff1524ace8994d4cfd333709557d88a"
+    },
+    {
+      "path": "saves/新的世界/data/raids.dat",
+      "hash": "e8358afce064c4b4292730cb3400ecaf52182847"
+    },
+    {
+      "path": "saves/新的世界/data/random_sequences.dat",
+      "hash": "7a4a5c74a3b5e05f1bac2c4cb7c2d241ef03afa3"
+    },
+    {
+      "path": "saves/新的世界/DIM-1/data/raids.dat",
+      "hash": "e8358afce064c4b4292730cb3400ecaf52182847"
+    },
+    {
+      "path": "saves/新的世界/DIM1/data/raids_end.dat",
+      "hash": "e8358afce064c4b4292730cb3400ecaf52182847"
+    },
+    {
+      "path": "saves/新的世界/entities/r.-1.-1.mca",
+      "hash": "886ee582e2947c4f72de6e503ae4d55bf09563b6"
+    },
+    {
+      "path": "saves/新的世界/entities/r.-1.0.mca",
+      "hash": "0056f0c246a1bc09940872bdc1dff87eb26a2d5b"
+    },
+    {
+      "path": "saves/新的世界/entities/r.0.-1.mca",
+      "hash": "4f36b0efb364175a4f0d98a2f24f73c16ba49ffa"
+    },
+    {
+      "path": "saves/新的世界/entities/r.0.0.mca",
+      "hash": "2b48f14ef0d30bb8878bc967261f6eb9a0b55918"
+    },
+    {
+      "path": "saves/新的世界/icon.png",
+      "hash": "50188e2097d0e0da3c562fcac3adfa34141dc20a"
+    },
+    {
+      "path": "saves/新的世界/level.dat",
+      "hash": "adc4b6acbd40509c34f57174d0ef70528c4b34f4"
+    },
+    {
+      "path": "saves/新的世界/playerdata/4b2b95db-b2fd-4b53-951c-7cedc79a4d1b.dat",
+      "hash": "64e21f0ca263267740ba1c69f2ea2a2cd8af2a2b"
+    },
+    {
+      "path": "saves/新的世界/region/r.-1.-1.mca",
+      "hash": "4a94ecafda617b5f00068aeae1b3281839d99013"
+    },
+    {
+      "path": "saves/新的世界/region/r.-1.0.mca",
+      "hash": "73bdeb9047f2786aca8a437f644bccfd1462a383"
+    },
+    {
+      "path": "saves/新的世界/region/r.0.-1.mca",
+      "hash": "59199c96c42cc54d725f9c249b010a0d83d97b66"
+    },
+    {
+      "path": "saves/新的世界/region/r.0.0.mca",
+      "hash": "798422cde92385a6ee654ea5bfc6d08f2178a4f1"
+    },
+    {
+      "path": "saves/新的世界/session.lock",
+      "hash": "2686137311c038a99622242fdb662b88c221c08d"
+    },
+    {
+      "path": "saves/新的世界/stats/4b2b95db-b2fd-4b53-951c-7cedc79a4d1b.json",
+      "hash": "a8b6705ae4a726e023744781a006002b2e153acf"
+    },
+    {
       "path": "shaderpacks/BSL_v10.1.8.zip",
       "hash": "e89818c8827d0131c102fb480c3c3446624db0df"
     },
@@ -556,6 +644,842 @@
     {
       "path": "shaderpacks/photon_v1.4.zip",
       "hash": "96c7730f5891a42e39bbf1f0f5a98fa99628a7fe"
+    },
+    {
+      "path": "xaero/minimap/Multiplayer_play.simpfun.cn/config.txt",
+      "hash": "74a1e30b659f8c294c227dfa7c8e9f662b2fa10e"
+    },
+    {
+      "path": "xaero/minimap/Multiplayer_play.simpfun.cn/dim%-1/mw$default_1.txt",
+      "hash": "e2a36ef7e549a402f449bf9c7a483958f1d184e0"
+    },
+    {
+      "path": "xaero/minimap/Multiplayer_play.simpfun.cn/dim%0/mw$default_1.txt",
+      "hash": "d08cc2cb9d6b1e6f5c310835c1520eece718ec93"
+    },
+    {
+      "path": "xaero/minimap/Multiplayer_play.simpfun.cn/dim%1/mw$default_1.txt",
+      "hash": "43a42d3dca811b5b57f9f4804110237c31896331"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/DIM-1/dimension_config.txt",
+      "hash": "29e7b04de4a8e88a1e56e3710fb55136f3204b64"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/DIM-1/mw$default/.lock",
+      "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/DIM-1/mw$default/1_-3.zip",
+      "hash": "232d6e78711ff7feee8094ae5394edbdc8e66c13"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/DIM-1/mw$default/2_-3.zip",
+      "hash": "696543117c1031c7a50ac18e4cac77fddd7fe51b"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/DIM-1/mw$default/cache_1/1_-3.xwmc",
+      "hash": "113cedb01d05361bcfeaf5db25526e9de749f40b"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/DIM-1/mw$default/cache_1/2_-3.xwmc",
+      "hash": "7dda9ecf0e74a2a4edc8bbb1ae3099ac603f8c43"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/DIM-1/mw$default/caves/1/1_-3.zip",
+      "hash": "86afa2323872afa7669f6b6da74c8446eaf5f260"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/DIM-1/mw$default/caves/1/2_-3.zip",
+      "hash": "388a033f995da8fc25b374399f94a36e6c8534c7"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/DIM-1/mw$default/caves/1/cache_1/1_-3.xwmc.outdated",
+      "hash": "80a1fcb3d0dda5734b1555704a50ffef58bb7908"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/DIM-1/mw$default/caves/1/cache_1/2_-3.xwmc.outdated",
+      "hash": "3896d2fa1ba0bd72148eb852c6f36c4fddaa32b9"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/DIM-1/mw$default/caves/2/1_-3.zip",
+      "hash": "098b7ab9ec255488fdef1ad364224226e6fcfc95"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/DIM-1/mw$default/caves/2/2_-3.zip",
+      "hash": "d62e2f7624505514b2d816964923e5a3069acfe3"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/DIM-1/mw$default/caves/2/cache_1/1_-3.xwmc",
+      "hash": "55c80c5c98e8a3e25901af0f1ea099967e190df3"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/DIM-1/mw$default/caves/2/cache_1/2_-3.xwmc",
+      "hash": "6a42b898b78bd4bac465916a85fcff79bc9b82cd"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/DIM-1/mw$default/caves/3/-1_0.zip",
+      "hash": "da9a3b2d38357a5e3853bacb53ea244c879f861e"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/DIM-1/mw$default/caves/3/0_0.zip",
+      "hash": "c4b8c97766f51ef27d0342a4716265f15fa00dab"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/DIM-1/mw$default/caves/3/1_-3.zip",
+      "hash": "11c7882ed8af2a55210be4518ceb5ae163b133a1"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/DIM-1/mw$default/caves/3/2_-3.zip",
+      "hash": "f80ff3676ef81d36671c1a807652f9ed7fc6eb37"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/DIM-1/mw$default/caves/3/cache_1/-1_0.xwmc.outdated",
+      "hash": "02844716382f42e3511843ea60161ad70190da52"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/DIM-1/mw$default/caves/3/cache_1/0_0.xwmc.outdated",
+      "hash": "53e97f3ee21f5d485dd86a825e2f7c6830965143"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/DIM-1/mw$default/caves/3/cache_1/1_-3.xwmc",
+      "hash": "c2976b39c37c93663b9d7a5be0df3f86ed48fb65"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/DIM-1/mw$default/caves/3/cache_1/2_-3.xwmc",
+      "hash": "cf495080c20b4714483dc4a0b7acb46677a0eb0d"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/DIM-1/mw$default/caves/4/1_-3.zip",
+      "hash": "6d35c5c5679800bba48e0777b348fbe784e97f45"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/DIM-1/mw$default/caves/4/2_-3.zip",
+      "hash": "38e51f27bff701e79bb3ea15906759c7d69178f4"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/DIM-1/mw$default/caves/4/cache_1/1_-3.xwmc",
+      "hash": "eddab2db5fc59ec73bcc5691975c6d9834e0e947"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/DIM-1/mw$default/caves/4/cache_1/2_-3.xwmc",
+      "hash": "b8eeb6d184ef2ba934f8d536bfdbced9dd859b51"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/DIM-1/mw$default/caves/5/1_-3.zip",
+      "hash": "ee5d429bd234f5ac686ca4536d5cce98dbbb883d"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/DIM-1/mw$default/caves/5/2_-3.zip",
+      "hash": "b7fec4de9786671d5fdb2283ceb35588234b7fe7"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/DIM-1/mw$default/caves/5/cache_1/1_-3.xwmc",
+      "hash": "a64c506d04974f9832d478e37ca202d346378974"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/DIM-1/mw$default/caves/5/cache_1/2_-3.xwmc",
+      "hash": "f6f1b7b2b8b63759f6d8e0f9506560bccb2ea42d"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/DIM-1/mw$default/caves/6/1_-3.zip",
+      "hash": "c09dd45f7b35d65fd6f3322fe92ec0fe6fc2a46a"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/DIM-1/mw$default/caves/6/2_-3.zip",
+      "hash": "7cfb49f9db4142e4675e0ffa3fd4fdc7e6a522b3"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/DIM-1/mw$default/caves/6/cache_1/1_-3.xwmc",
+      "hash": "591ab9c3f80dadaf3413be552f25854ddf068915"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/DIM-1/mw$default/caves/6/cache_1/2_-3.xwmc",
+      "hash": "46907c443603bdb1906adc64d0baddc8ee4ebec9"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/DIM-1/mw$default/caves/7/1_-3.zip",
+      "hash": "6d21b3e522e01a628224be7273fa05babc9518d0"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/DIM-1/mw$default/caves/7/2_-3.zip",
+      "hash": "cee8f533820dabd49f497d7a37ef3cfd3b2767d8"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/DIM-1/mw$default/caves/7/cache_1/1_-3.xwmc.outdated",
+      "hash": "95c1d9ef55dc38c2b079c5492001bff8c6669151"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/DIM-1/mw$default/caves/7/cache_1/2_-3.xwmc.outdated",
+      "hash": "a6ef1caee2ff4f1316d60c5ad7c14e90f3df5296"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/DIM1/dimension_config.txt",
+      "hash": "79bf13c2b64428f2fb743e3650307ec5cf60c94e"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/DIM1/mw$default/-1_-1.zip",
+      "hash": "83a7725dc9a391e412bc0c891bc06561f8379ffb"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/DIM1/mw$default/-1_0.zip",
+      "hash": "b66ce265a7e9214671748b547d2cbd0a03349d79"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/DIM1/mw$default/.lock",
+      "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/DIM1/mw$default/0_-1.zip",
+      "hash": "e97e39eff0647d28bc8a6f3339032d2f810b3b92"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/DIM1/mw$default/0_0.zip",
+      "hash": "35cc8a02d44f911cd52b0f7cd85b99a22994b54c"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/DIM1/mw$default/cache_1/-1_-1.xwmc.outdated",
+      "hash": "ad55c4529edd1eb03b74a6020748806f75a262e1"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/DIM1/mw$default/cache_1/-1_0.xwmc.outdated",
+      "hash": "2bf7394577078de1c8372bfa9bc25825f65c2c77"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/DIM1/mw$default/cache_1/0_-1.xwmc.outdated",
+      "hash": "a837b8224e182ef36033a5802689d2f5686c32a5"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/DIM1/mw$default/cache_1/0_0.xwmc.outdated",
+      "hash": "cd76ac0823b02fa754d9975ed958ba267cc459ce"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/dimension_config.txt",
+      "hash": "8b8c99f34d1643224bc3e8298966259dad7ddd11"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/-10_31.zip",
+      "hash": "def1788bdf2a90f4d3562790c9f6ef589ed679f7"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/-1_-1.zip",
+      "hash": "3954520337383f4ff9b459c8a1f5f11956f335c9"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/-1_-2.zip",
+      "hash": "266a7c8ca37eb6b33dfa60794a2eb63b3bbfbedf"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/-1_-4.zip",
+      "hash": "2b8b1caf1992b3de7866587dd5dd337e5d7a5067"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/-1_-5.zip",
+      "hash": "8642c198007a3c7eb328a5ae14f593543af15091"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/-1_0.zip",
+      "hash": "7fd794b1e951a66dc4779189362d800ac630db41"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/-1_2.zip",
+      "hash": "edcf676f14638f4a823259d7d77c50566c544c82"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/-1_3.zip",
+      "hash": "182bfbb53b404d0ae29c52e82498281cb0d4b4d1"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/-2_2.zip",
+      "hash": "8c70ab2e32672869dd3545dd0af528aa571d2373"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/-2_3.zip",
+      "hash": "acb81d5806f4d8bae1b590c18c49a20bfb49e0e2"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/-3_-2.zip",
+      "hash": "c11f7067e8f33eeaf46b529bc26899298cba8703"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/-3_-3.zip",
+      "hash": "ce03395027ad758d1743a05fa951df4afa90389b"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/-4_-2.zip",
+      "hash": "dca2b3fac8289a896ee6d8c1b9dc38b6c0b26e11"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/-4_-3.zip",
+      "hash": "bb10abdb69a5aa9e04e5fd2e0832cbdd7f3f1d27"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/-9_31.zip",
+      "hash": "b720a4bed9a46cd4945f2a88e1990fe3ed78264f"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/.lock",
+      "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/0_-1.zip",
+      "hash": "cc4f5aaafe43861a1243790a428e0a1271ae3173"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/0_-2.zip",
+      "hash": "0aba9aaccb5c6cea4e59bb598b27c58f272a4538"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/0_-3.zip",
+      "hash": "02916ad75950c8bc967a4d39f71d72946c2d6fcc"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/0_-4.zip",
+      "hash": "9d3341b1bec40dc37a5729767d69f34340a0a098"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/0_-5.zip",
+      "hash": "0c8e920e17d1ac8e293bf6b7423aaafc6dde8ed4"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/0_0.zip",
+      "hash": "aa75bb823548a403ebb35df39d28096cf05c933b"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/17_-20.zip",
+      "hash": "9a8a209093359c37dce4e7f29cad133d504e752a"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/18_-20.zip",
+      "hash": "bb1147a93faa80fe318b77b677c0f48bb0a856f5"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/18_-21.zip",
+      "hash": "d67fe551630d806d522a32bb0218e099f8e481e3"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/cache/1/-1_-1.xwmc",
+      "hash": "44e02ba074df2bf68197e83149e1841158426e17"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/cache/1/-1_-2.xwmc",
+      "hash": "6a1d0f1778380160f302fca7b27e380efc3fc75a"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/cache/1/-1_-3.xwmc",
+      "hash": "14c243105100f3c0ac3dc9e42c2eb3cec0b6b3db"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/cache/1/-1_0.xwmc",
+      "hash": "0cf396c8ddde9a3924aee3cab42a314a311332fd"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/cache/1/-1_1.xwmc",
+      "hash": "9d0b83ef2fd9d7915467e4ab0079c38dd9c75638"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/cache/1/-2_-1.xwmc",
+      "hash": "501db68ec7f5c47e00ac190756b2fc490cc1ceae"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/cache/1/-2_-2.xwmc",
+      "hash": "c448a093b47ec504981ca813b64ca0013e516c3c"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/cache/1/0_-1.xwmc",
+      "hash": "3fedf5ac652285e9d88521ce3fadab35c431bff2"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/cache/1/0_-2.xwmc",
+      "hash": "ddb82728af51f6b722d1fb1731858c2af196bd90"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/cache/1/0_-3.xwmc",
+      "hash": "33b22a33adb97ce0b91162bfb68fe4e138fc70d7"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/cache/1/0_0.xwmc",
+      "hash": "7b9a295b30ef68044ac8435d872cd42db311deb1"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/cache/1/8_-10.xwmc",
+      "hash": "1c410645ac5b2761e33afb2c1b9c6bd114a17a94"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/cache/1/9_-10.xwmc",
+      "hash": "6fdbddd775da7ddcbd9580770389a21a08781c1d"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/cache/2/-1_-1.xwmc",
+      "hash": "b2574d7731b10d2b7591a5f0b92a47b23fc35582"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/cache/2/-1_-2.xwmc",
+      "hash": "0b0e2a18e8ea733250a373ae88e51f0c620a1ee9"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/cache/2/-1_0.xwmc",
+      "hash": "40b5a4f69b75f9df382071ab4e965503ed1026a0"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/cache/2/0_-1.xwmc",
+      "hash": "07a2713b6d1fecd3ef703ed6ceaa81530bf0c5cb"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/cache/2/0_-2.xwmc",
+      "hash": "42e0f5af7355747370d8ded8764dc10842caedd5"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/cache/2/0_0.xwmc",
+      "hash": "c9d817bba9004498cdb20e65c6560e76351c474c"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/cache/2/4_-5.xwmc",
+      "hash": "bebf974d6658b6c6f6d75f964bb922eaaec1bb93"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/cache/3/-1_-1.xwmc",
+      "hash": "528c2ff151bd41600894ae22a7ef0d10aa93598a"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/cache/3/-1_0.xwmc",
+      "hash": "2b55cd42702f0c866bff7939804e49519a20d2e1"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/cache/3/0_-1.xwmc",
+      "hash": "01a67d06b7c99b4f6b96e871f5a9c41339df4fe3"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/cache/3/0_0.xwmc",
+      "hash": "c4ffc4836c1779c36453709df4fd66a33cb0227b"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/cache/3/2_-3.xwmc",
+      "hash": "f23152efe63f205472bc163eba7620fe6bb4dee1"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/cache_1/-10_31.xwmc",
+      "hash": "cae8eefc3900a774e193fc59933ccf7d14e9f9c7"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/cache_1/-1_-1.xwmc.outdated",
+      "hash": "5d6b8d788a0b9b9394a2dc91c5d9b7c0f33bb6a7"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/cache_1/-1_-2.xwmc",
+      "hash": "c2c546c7b0b843854f35726e09eda6f86f9c5ede"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/cache_1/-1_-4.xwmc",
+      "hash": "d432e7d337184f653cc395a9ed42cdbbf6b4f1aa"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/cache_1/-1_-5.xwmc",
+      "hash": "528cf2ab16f688a3fe54752a027ef89c86d7a76e"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/cache_1/-1_0.xwmc.outdated",
+      "hash": "e09467d0eaff27c62db0a82f55993ff3f0fe0b86"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/cache_1/-1_2.xwmc",
+      "hash": "148b831cac3f168a89b352d37b3efa4221f11a21"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/cache_1/-1_3.xwmc",
+      "hash": "966cd5cc099feda006d2dc9450c0133e1de73896"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/cache_1/-2_2.xwmc",
+      "hash": "794c4348585ec00d2ed1aa2114e54991ae81eb41"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/cache_1/-2_3.xwmc",
+      "hash": "86716dbfcdd03d3d718cbe6090858b0557d9630d"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/cache_1/-3_-2.xwmc",
+      "hash": "11b0ee8402ff052f65c0bba85a7bf4d582114ffe"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/cache_1/-3_-3.xwmc",
+      "hash": "8836acddb081cf4c79a54b8997b226e20c143bee"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/cache_1/-4_-2.xwmc",
+      "hash": "d308d05580fff74bc2cc549586ec968d8d94d496"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/cache_1/-4_-3.xwmc",
+      "hash": "eb443b1be4a3828f1a9c3e93eecd77ff4ad668be"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/cache_1/-9_31.xwmc",
+      "hash": "52efd6ed9e181c3f8dccc4ed151f561a631f93c7"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/cache_1/0_-1.xwmc.outdated",
+      "hash": "aa8adaaad9d422e61318b23ae546b5b99a32a893"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/cache_1/0_-2.xwmc",
+      "hash": "59e5d729d457a3e60b2f81b28004f34ba6ca7489"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/cache_1/0_-3.xwmc",
+      "hash": "6652dfb1ef8be8c414b2d3ac8b2f7237d8f0d973"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/cache_1/0_-4.xwmc",
+      "hash": "707b8fc48894695849986b60d3a99bc6df19b911"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/cache_1/0_-5.xwmc",
+      "hash": "3b0c864ea54beccba77398fe060471163a52b4ab"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/cache_1/0_0.xwmc.outdated",
+      "hash": "c822dc2a298da5a288f616581398f7f8275a7d98"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/cache_1/17_-20.xwmc.outdated",
+      "hash": "7ad0cbd0c386e32a372de2397ade3f1a41b79f6d"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/cache_1/18_-20.xwmc.outdated",
+      "hash": "6c8d8a136bf8346ab543ec05dcbc88834e997ece"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/cache_1/18_-21.xwmc",
+      "hash": "1281d3779f39e91ffcb1733a1b8cd5628502931b"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/0/-1_-1.zip",
+      "hash": "6f6136408b8ab0f7edd21e99e4e60c0602fbe8c2"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/0/-1_0.zip",
+      "hash": "383c1b936d50d9602979f01627676f05ecb2f003"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/0/0_-1.zip",
+      "hash": "f7559b02bb9844fa7fe5f6fc14145d6280c4a475"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/0/0_0.zip",
+      "hash": "7aa0df062389b58e4a0c05bd3aec46856c334267"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/0/cache_1/-1_-1.xwmc",
+      "hash": "ec17aaba13a4097a7755d53e60c0cc7d78a299f4"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/0/cache_1/-1_0.xwmc",
+      "hash": "c9896cb3c46e1035734ad7780269f6eb8fda6bd9"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/0/cache_1/0_-1.xwmc",
+      "hash": "0b408735c1929d2d60bf574c710ff8eee5f85a07"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/0/cache_1/0_0.xwmc",
+      "hash": "9eeefe53a52e91c7d50653b936cfd7e498286e18"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/1/-1_-1.zip",
+      "hash": "f1bf93fd7c312904f760ab8c870061e8dec6149b"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/1/-1_0.zip",
+      "hash": "936b098ff7c344ea167fa1b5b98c380b139b992e"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/1/0_-1.zip",
+      "hash": "96554d77fa84365ce7d3fdc098fe1f3d53dd9463"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/1/0_0.zip",
+      "hash": "8cfbccb05e056a6c2f2a130f08c70c82f4fa1388"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/1/18_-20.zip",
+      "hash": "bc5cbfbf18cb95710eaa325e6ba5c253b50ad7d8"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/1/cache_1/-1_-1.xwmc",
+      "hash": "e42a1d0b1115323b1d9d4bbc4336f15cdd32712c"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/1/cache_1/-1_0.xwmc",
+      "hash": "5b55a22148c20cbc1f838bcc23ea349438aad7dc"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/1/cache_1/0_-1.xwmc",
+      "hash": "307fa211c56ee07cf4027f71e64853a655b8b21c"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/1/cache_1/0_0.xwmc",
+      "hash": "9893ffe067d91cadd5160d7879ad2a6c7cbb4d9b"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/1/cache_1/18_-20.xwmc",
+      "hash": "d2c8dc237d4483869ece9da6f0d73142cdb7ca1b"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/2/-1_-1.zip",
+      "hash": "05c7a4d1c07b16102a9442a616a421c3c936a5db"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/2/-1_0.zip",
+      "hash": "c1b70542a187d73c635183116de56fd0126c8b45"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/2/0_-1.zip",
+      "hash": "f06526883d26583c32d22e7b10504ae51cf2f5bf"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/2/0_0.zip",
+      "hash": "1d0d7e634d4dc50c70d7d9ef5b966e47f5fcf856"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/2/cache_1/-1_-1.xwmc",
+      "hash": "127320eb3dc91873985e6bad822483eea148868f"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/2/cache_1/-1_0.xwmc",
+      "hash": "81c1bad19ee086f573be4a2fd5a74f5910f4be96"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/2/cache_1/0_-1.xwmc",
+      "hash": "0b9aec2eb9261dfed3254534748823f46649b60b"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/2/cache_1/0_0.xwmc",
+      "hash": "a59c157e8e4ff94dd3ed9222b4b28375702f7625"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/3/-1_-1.zip",
+      "hash": "507f16bd806455a19ef5dbd38e005535ad0f7440"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/3/-1_0.zip",
+      "hash": "7dd784a7c33ae6ca76f077fe4b9a42236916dc2a"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/3/0_-1.zip",
+      "hash": "dc68f932963055ef330ab97f33fb7b754f153414"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/3/0_-3.zip",
+      "hash": "2415868c0409ab9b85bd2b1a1bcc6540cbccb1ac"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/3/0_-4.zip",
+      "hash": "a0d819e1ddc8828bb3a227addd07411dc53f6c26"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/3/0_0.zip",
+      "hash": "58258c70f572f120b73372aa916ebb8e8bfa7f30"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/3/18_-20.zip",
+      "hash": "765fc1538cd06b1d7fb0f5bf4a58890e4f25d907"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/3/cache_1/-1_-1.xwmc",
+      "hash": "83eb1addaf29f5d61cf50fcdfd124683c45efefd"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/3/cache_1/-1_0.xwmc",
+      "hash": "dd74fb99a32a62be76a34362052c83508c61aa8e"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/3/cache_1/0_-1.xwmc",
+      "hash": "d8e9088667b170888aee85b953c3d32334500b98"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/3/cache_1/0_0.xwmc",
+      "hash": "c07a51e3d613b0a79ce4df55eee57311c4b2e1e0"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/3/cache_1/18_-20.xwmc",
+      "hash": "8211fcc07eaca6d5ee89a73f9f9c91d3c881933f"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/4/-10_31.zip",
+      "hash": "67c2bd161ecef0f4311d535dff47cbe240d12c6d"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/4/-1_-1.zip",
+      "hash": "b1cc7873d8c788d690b82fd1e566265270288dc1"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/4/-1_-2.zip",
+      "hash": "6187a4d79636cd587d4306513612db7e5fab336a"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/4/-1_-4.zip",
+      "hash": "c30d7b3526c66834425d6965d738ba01c4cc2b80"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/4/-1_-5.zip",
+      "hash": "710879dc035e2a257705a2db2f87e87668794ca9"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/4/-1_0.zip",
+      "hash": "7857f3d84a118acccdc96c307f004a5ce6779495"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/4/-1_2.zip",
+      "hash": "23de0147cc3f4f8fc9609a0a3d67d61550fd6dc4"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/4/-1_3.zip",
+      "hash": "d02f6349e64495bf169eda7be4ced51d8d670bc4"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/4/-2_2.zip",
+      "hash": "5dffcb846fb1f2334b0a3bac68f28a9f4bc0424a"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/4/-2_3.zip",
+      "hash": "0ad4e5e55a94134b3261efaccfc2dad51f0e9892"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/4/-9_31.zip",
+      "hash": "3e19b4a0dafbdbdf14216c7c25bb5f79f353d5e5"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/4/0_-1.zip",
+      "hash": "326f16a29741fd305919ad1c924b9ea14b9c6b60"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/4/0_-2.zip",
+      "hash": "7a43a0561d9becb6ffc8919fb0ba842fa61d366f"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/4/0_-3.zip",
+      "hash": "0f81e00778620234aa187b4ba32e1c32a16ce866"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/4/0_-4.zip",
+      "hash": "c951a4a099e6e422214c3b9c67aebcae2f876a41"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/4/0_-5.zip",
+      "hash": "1da23a2e33bb43815556f3af2830e4a8b5d5be39"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/4/0_0.zip",
+      "hash": "d810ee9a5b459e4a5dbc92c42c05bce92f5aeff2"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/4/17_-20.zip",
+      "hash": "a4fa91c42674ded16c5bd42f98d0ffe9069f720e"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/4/18_-20.zip",
+      "hash": "e11e27022f313dd350dadf14799406d0d6a34dea"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/4/cache_1/-10_31.xwmc",
+      "hash": "3d63cffb673427b0d1aa0c6ab87c93277ca123ad"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/4/cache_1/-1_-1.xwmc",
+      "hash": "e76bd82e105d215271ca8570045aaa7604680300"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/4/cache_1/-1_-2.xwmc",
+      "hash": "72ff3ef5998ca0c6ff93ef9c01fb10486aed09a4"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/4/cache_1/-1_-4.xwmc",
+      "hash": "0dd59cda2d5010c52ecdbf85756fea28885b6006"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/4/cache_1/-1_-5.xwmc",
+      "hash": "594bcf4bb1babbf9cb00c4a6cdf122534f6993ba"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/4/cache_1/-1_0.xwmc",
+      "hash": "9b77c3e352b3d64baabb68e19a4d649d50aaef8e"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/4/cache_1/-1_2.xwmc",
+      "hash": "75fdb3e2f375fb584f9d2e6f37ba087766cf6961"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/4/cache_1/-1_3.xwmc",
+      "hash": "2dcf31dedc1083c3fc2d4ddee59146c9ff1144da"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/4/cache_1/-2_2.xwmc",
+      "hash": "03bfa63aefa2b3cecdac8ff6c480309591340368"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/4/cache_1/-2_3.xwmc",
+      "hash": "c752342c8773601e4f21001f67c5ef23d6d5a034"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/4/cache_1/-9_31.xwmc",
+      "hash": "dd5609c40d0660883da182ae981f98df98a79f92"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/4/cache_1/0_-1.xwmc",
+      "hash": "a92a43d095418a1e025f94dc43f0c6c72be40a05"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/4/cache_1/0_-2.xwmc",
+      "hash": "fd243b14a9919396611819a71849ee369b837628"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/4/cache_1/0_-3.xwmc",
+      "hash": "ef2d546b078e6393480bfd57f3671a819f666237"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/4/cache_1/0_-4.xwmc",
+      "hash": "34414f4a372596c056e1a2fe3b747de21ae954f7"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/4/cache_1/0_-5.xwmc",
+      "hash": "4b2841e27faac7ce1d7ae53b995ae351b29416ec"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/4/cache_1/0_0.xwmc",
+      "hash": "9fe61aec93c9076e9ff20d22cd3ccc9c253c973a"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/4/cache_1/17_-20.xwmc",
+      "hash": "eea004e688c06fb601c615a96237559b3e80b51c"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/4/cache_1/18_-20.xwmc",
+      "hash": "f4ecb0aed9d9d0a27fee74c090aea9ff54ae990a"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/5/18_-20.zip",
+      "hash": "61a7e54390771b78ef05200be73acbc77899949a"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/5/cache_1/18_-20.xwmc",
+      "hash": "ebc5c9c05d14f6f902ba95dc06d933b59906624d"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/7/18_-20.zip",
+      "hash": "e0a6d51b6deda9661ffb31f998611d3bb929879a"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/null/mw$default/caves/7/cache_1/18_-20.xwmc",
+      "hash": "6f74d3ee66f305b606e3c44d5acf813e95d7a2f5"
+    },
+    {
+      "path": "xaero/world-map/Multiplayer_play.simpfun.cn/server_config.txt",
+      "hash": "b4634cfdad8f61db6a247d4b53275501ab35baa2"
+    },
+    {
+      "path": "XaeroWaypoints_BACKUP240807/Multiplayer_play.simpfun.cn/config.txt",
+      "hash": "49a1377f5442c488d55f2a5e0fa9213aa73629e2"
     }
   ],
   "addons": [
