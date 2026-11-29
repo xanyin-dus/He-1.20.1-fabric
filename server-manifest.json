@@ -1,0 +1,571 @@
+{
+  "name": "HE-1.20.1-Fabric",
+  "author": "SoggySailor",
+  "version": "2.1",
+  "description": "** 仅支持使用HMCL的玩家自动更新，资源由gitee pages上传",
+  "fileApi": "https://xuan__ying.gitee.io/he-1.20.1-fabric",
+  "files": [
+    {
+      "path": "config/appleskin.json5",
+      "hash": "4994b8afdf50b6412aa302a70c31a9f04bfb73fa"
+    },
+    {
+      "path": "config/bettervillage_1.properties",
+      "hash": "1134eec866f6d80f878defd1abf2a8c212b8a4fe"
+    },
+    {
+      "path": "config/carryon-client.json",
+      "hash": "6da1e21e217a6a82ccdbbd3442a2ec74f1f1157d"
+    },
+    {
+      "path": "config/carryon-common.json",
+      "hash": "39e43931a604185c86bfa17257885aad240ee840"
+    },
+    {
+      "path": "config/chunky/config.json",
+      "hash": "a8157f2e1e649b891aaccb8ec83d38c84429c82a"
+    },
+    {
+      "path": "config/citresewn-defaults.json",
+      "hash": "0cb297b69dea869c0a2479cc08141a2e4f8b370b"
+    },
+    {
+      "path": "config/citresewn.json",
+      "hash": "962b8fbc4f2e6dd6ae7f3c4074281276e3c332ed"
+    },
+    {
+      "path": "config/cullleaves.json",
+      "hash": "e23354e548653ad779a519da30f6e3a25fe0ce3d"
+    },
+    {
+      "path": "config/dynamiclights.json",
+      "hash": "09a84bcc8d2d5df89b65950911160b588573881b"
+    },
+    {
+      "path": "config/emi.css",
+      "hash": "1640c782eb6f836072a2058d636d81ff84f72704"
+    },
+    {
+      "path": "config/eplus.cfg",
+      "hash": "5b159096bf024955b5b29e7813f977522fb9e236"
+    },
+    {
+      "path": "config/fabric/indigo-renderer.properties",
+      "hash": "47f0c698238f1f5b5c4d7876c8c5118d5ae391d8"
+    },
+    {
+      "path": "config/farmersdelight-client.toml",
+      "hash": "0837b7da65d2d2b5fe8430ecddae8a97379d8c55"
+    },
+    {
+      "path": "config/farmersdelight-common.toml",
+      "hash": "c722e72e3823f4a21828fdb0d473e105bb87fe24"
+    },
+    {
+      "path": "config/ferritecore.mixin.properties",
+      "hash": "69e297dba67843f367101f4efc5d27bbcda27c1e"
+    },
+    {
+      "path": "config/forgeconfigapiport.toml",
+      "hash": "55e5f6d3e9f7fcbc87df5dab701aaec1ac7fc374"
+    },
+    {
+      "path": "config/inventoryprofilesnext/integrationHints/exampleIntegrationHints.json",
+      "hash": "2bedb4d58a778b937dd9da01c50a46af9887709b"
+    },
+    {
+      "path": "config/inventoryprofilesnext/inventoryprofiles.json",
+      "hash": "58b81b870399a90daad1a3249c68c2d5bd18abf9"
+    },
+    {
+      "path": "config/inventoryprofilesnext/play.simpfun.cn\u002629431/villager-trading-config.json",
+      "hash": "e2593acfcb9d84fa2c050b145242d28cc28fb25f"
+    },
+    {
+      "path": "config/inventoryprofilesnext/play.simpfun.cn\u002636405/lockSlots.txt",
+      "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+    },
+    {
+      "path": "config/inventoryprofilesnext/play.simpfun.cn\u002636405/prev-villager-trading-config.json",
+      "hash": "e2593acfcb9d84fa2c050b145242d28cc28fb25f"
+    },
+    {
+      "path": "config/inventoryprofilesnext/play.simpfun.cn\u002636405/villager-trading-config.json",
+      "hash": "e2593acfcb9d84fa2c050b145242d28cc28fb25f"
+    },
+    {
+      "path": "config/inventoryprofilesnext/villager-trading-config.json",
+      "hash": "e2593acfcb9d84fa2c050b145242d28cc28fb25f"
+    },
+    {
+      "path": "config/iris.properties",
+      "hash": "39a2aaa32183cec3dc712ee73f4ebb704c8003e1"
+    },
+    {
+      "path": "config/ironchests/chests/barrels/copper.json",
+      "hash": "cd01d2020e912e0c29893e06780317debd97b490"
+    },
+    {
+      "path": "config/ironchests/chests/barrels/crystal.json",
+      "hash": "7d5760d6552fb259d69b15148ee54054084a70c8"
+    },
+    {
+      "path": "config/ironchests/chests/barrels/diamond.json",
+      "hash": "32caa308fa8ac9ad57606bb02d51726a17eae166"
+    },
+    {
+      "path": "config/ironchests/chests/barrels/gold.json",
+      "hash": "919eaa6e0c14692c604afe69d198273f39ac7a40"
+    },
+    {
+      "path": "config/ironchests/chests/barrels/iron.json",
+      "hash": "052b560b81e5a0563daf2ae8396a7c666b6703f5"
+    },
+    {
+      "path": "config/ironchests/chests/barrels/netherite.json",
+      "hash": "da5258c7de16eb79307d1ce114f4d18329ea8442"
+    },
+    {
+      "path": "config/ironchests/chests/barrels/obsidian.json",
+      "hash": "b0ecc267fceada9576a0408daee9c6318fc6534d"
+    },
+    {
+      "path": "config/ironchests/chests/copper.json",
+      "hash": "f30e0c23ab576dcf270d3652dbf460cbb85a4ece"
+    },
+    {
+      "path": "config/ironchests/chests/crystal.json",
+      "hash": "15bc889ab0e8ff37780bdb5b35af7f6b5af8fb48"
+    },
+    {
+      "path": "config/ironchests/chests/diamond.json",
+      "hash": "75ed9426db10bb333445309c071fe5a6f8ff8614"
+    },
+    {
+      "path": "config/ironchests/chests/dirt.json",
+      "hash": "6c9810342b7a7a5f1feba95da67e1b2002681cb6"
+    },
+    {
+      "path": "config/ironchests/chests/gold.json",
+      "hash": "1fa3369b95fdd3d74ee4312a166faab775dbdee0"
+    },
+    {
+      "path": "config/ironchests/chests/iron.json",
+      "hash": "6238877ad279505aaec9cc1fa130061c7c1c8afe"
+    },
+    {
+      "path": "config/ironchests/chests/netherite.json",
+      "hash": "68228fd52f5d7f8c74e19ebff58aacc70736c958"
+    },
+    {
+      "path": "config/ironchests/chests/obsidian.json",
+      "hash": "beadab0c86a0e4d411d125a441323f2b06010d12"
+    },
+    {
+      "path": "config/ironchests/defaults.properties",
+      "hash": "bc23bd38a5290ef28b9ace5ba92136bedec04c28"
+    },
+    {
+      "path": "config/ironchests/upgrade_types/copper.json",
+      "hash": "10920a753874f35e5744eedd8f673b0c57fb634c"
+    },
+    {
+      "path": "config/ironchests/upgrade_types/crystal.json",
+      "hash": "0af9ded9585882456540a78074be509e9cc9bbeb"
+    },
+    {
+      "path": "config/ironchests/upgrade_types/diamond.json",
+      "hash": "cdd9913f1e8565524ec45952848747b60466af3d"
+    },
+    {
+      "path": "config/ironchests/upgrade_types/gold.json",
+      "hash": "a7e1fe60ba092dc58f4f7f1bd99931ae88513aec"
+    },
+    {
+      "path": "config/ironchests/upgrade_types/iron.json",
+      "hash": "9a24fc1ddb002254e007787bfc1db556665cd119"
+    },
+    {
+      "path": "config/ironchests/upgrade_types/netherite.json",
+      "hash": "cf3d580b49587416b324ab84e7d6407db298a548"
+    },
+    {
+      "path": "config/ironchests/upgrade_types/obsidian.json",
+      "hash": "d1a2093b4fc0dd3ffad4c99268682db09d6b034b"
+    },
+    {
+      "path": "config/jade/hide-blocks.json",
+      "hash": "8b3297cc5db5ed84dd48d2905fb21ee3063e0e25"
+    },
+    {
+      "path": "config/jade/hide-entities.json",
+      "hash": "548656ff89ad489730a4b5fdf071a6e98fcd5033"
+    },
+    {
+      "path": "config/jade/jade.json",
+      "hash": "a50b1473e4a33916b7491f803495ea9345858e93"
+    },
+    {
+      "path": "config/jade/plugins.json",
+      "hash": "34748e8cb607c9e38f8d9443038d551184ce1bf3"
+    },
+    {
+      "path": "config/jade/sort-order.json",
+      "hash": "352be3a8e2e610011d988ad246e17cb3d317b00a"
+    },
+    {
+      "path": "config/jade/usernamecache.json",
+      "hash": "485b2af122f6daa7339bfe8409760c1a9eb002f4"
+    },
+    {
+      "path": "config/jei/blacklist.cfg",
+      "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+    },
+    {
+      "path": "config/jei/jei-client.ini",
+      "hash": "0f021f42f3b972d0e6a3af28cda01e290611329e"
+    },
+    {
+      "path": "config/jei/jei-colors.ini",
+      "hash": "a9467c371d970f3bb88284e5878460e052589fc1"
+    },
+    {
+      "path": "config/jei/jei-debug.ini",
+      "hash": "f9bc860103810eed50e7e116dd960c2cb961f55e"
+    },
+    {
+      "path": "config/jei/jei-mod-id-format.ini",
+      "hash": "463229eb371eb1ddedf018aca6199c85267b41f2"
+    },
+    {
+      "path": "config/jei/recipe-category-sort-order.ini",
+      "hash": "7f92cdf8c2af2b0376dfc5d29d794f8e78a99a7f"
+    },
+    {
+      "path": "config/libraryferret_1.properties",
+      "hash": "64c1cedb44335d51c47ecef0a6e9ee3163fb50b4"
+    },
+    {
+      "path": "config/lithium.properties",
+      "hash": "d4d30939d76f2e3e7ab2736e9649be0abcc310c0"
+    },
+    {
+      "path": "config/midnightlib.json",
+      "hash": "9a5bd042eb352a8d2fb2f946bba8d31d463abd37"
+    },
+    {
+      "path": "config/modmenu.json",
+      "hash": "7e4d498194b4cfea3ac311623fe09a3fa2927860"
+    },
+    {
+      "path": "config/MouseTweaks.cfg",
+      "hash": "651b3e4db2d430dc1da3566b2984b264061a6794"
+    },
+    {
+      "path": "config/naturalist.json",
+      "hash": "e59fb24d560e46418c7de392f42ea2aff1c7452f"
+    },
+    {
+      "path": "config/naturescompass.json",
+      "hash": "1e56c5d53fd3002b48f91347143b2b1bbae65eb4"
+    },
+    {
+      "path": "config/oxycarbide.json",
+      "hash": "4ac63642a5fa052ca43948bc03875da47a7c0f47"
+    },
+    {
+      "path": "config/priceflow/config.json",
+      "hash": "33a9cee1e33a4564bd88e99f912314d8b8390309"
+    },
+    {
+      "path": "config/priceflow/state.json",
+      "hash": "0bc81b2f81d1d13d70d62e4921e74ae5fd306c45"
+    },
+    {
+      "path": "config/sodium-fingerprint.json",
+      "hash": "5e5ac51b4a4990d7e1ffcfc03b39687252c51462"
+    },
+    {
+      "path": "config/sodium-mixins.properties",
+      "hash": "b1fdf3038060accec696177db699276ed074a6d2"
+    },
+    {
+      "path": "config/sodium-options.json",
+      "hash": "80347d5c8759ff18d8d0af35b0ad9719f8768926"
+    },
+    {
+      "path": "config/waystones-common.toml",
+      "hash": "51a6db17e79dba7fecece4e541921b7b14bcbd01"
+    },
+    {
+      "path": "config/xaero/lib/client.cfg",
+      "hash": "45cccfb3eb8a7a784bd4c29539e5558445f90bcf"
+    },
+    {
+      "path": "config/xaero/lib/common.cfg",
+      "hash": "8ae8d6ea0330bec2c0db28b109a12443708f1e7b"
+    },
+    {
+      "path": "config/xaero/lib/profiles/default.cfg",
+      "hash": "253bac0f5181c8db8e488832c46a8d40018650cf"
+    },
+    {
+      "path": "config/xaero/lib/server_profiles/default.cfg",
+      "hash": "8efdb5a6c4f4f41a36b531d54592321012491fb2"
+    },
+    {
+      "path": "config/xaero/minimap/client.cfg",
+      "hash": "a18a4a75d6f033c35ecde56c14306760715a3a19"
+    },
+    {
+      "path": "config/xaero/minimap/common.cfg",
+      "hash": "de09f45b29b264432b80d34bb0c336bd552fb9ee"
+    },
+    {
+      "path": "config/xaero/minimap/default_radar_categories_client.json",
+      "hash": "e058f3dfac7d6a3441196628f1aa93616721ecce"
+    },
+    {
+      "path": "config/xaero/minimap/default_radar_categories_server.json",
+      "hash": "c247867b018103357eb4015059fe209cc562de51"
+    },
+    {
+      "path": "config/xaero/minimap/profiles/default.cfg",
+      "hash": "f2f6ac1fbc53ce3a08e002735fefd93bed2db8ab"
+    },
+    {
+      "path": "config/xaero/minimap/profiles/info_display_config/default.cfg.txt",
+      "hash": "2b8d12369471b57bfa6426254b2170bc8e6b3b88"
+    },
+    {
+      "path": "config/xaero/minimap/server_profiles/default.cfg",
+      "hash": "8efdb5a6c4f4f41a36b531d54592321012491fb2"
+    },
+    {
+      "path": "config/xaero/world-map/client.cfg",
+      "hash": "27b70648a1bccd0561ae94c0a1a978f283893dea"
+    },
+    {
+      "path": "config/xaero/world-map/common.cfg",
+      "hash": "c3c64f24c8d33940264147473e4a1c8ba5c219ff"
+    },
+    {
+      "path": "config/xaero/world-map/profiles/default.cfg",
+      "hash": "2f1680b1a14bf8cc756c5911c9b9f90e119a365e"
+    },
+    {
+      "path": "config/xaero/world-map/server_profiles/default.cfg",
+      "hash": "8efdb5a6c4f4f41a36b531d54592321012491fb2"
+    },
+    {
+      "path": "config/xaerohud.txt",
+      "hash": "9b2b47ea69e26908152d7ed1c6f90222745dced0"
+    },
+    {
+      "path": "config/xaeropatreon.txt",
+      "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+    },
+    {
+      "path": "config/yacl.json5",
+      "hash": "ef6eac77bc8ec50971872b820002db7227ece802"
+    },
+    {
+      "path": "config/zoomify.json",
+      "hash": "d9a9878c8753f2580a0b43eb6afd7c6dfec31902"
+    },
+    {
+      "path": "mods/appleskin-fabric-mc1.20.1-2.5.2.jar",
+      "hash": "f859bb13130788ae2dc2e76a9c80c89e4bbbef5f"
+    },
+    {
+      "path": "mods/balm-fabric-1.20.1-7.3.44.jar",
+      "hash": "a35c3b59dd0fe3251fb2d9d618e85e6aa3787bc5"
+    },
+    {
+      "path": "mods/bettervillage-fabric-1.20.1-3.3.1.jar",
+      "hash": "e8396768af26a6f79cae9d05ddc6bce9f2944306"
+    },
+    {
+      "path": "mods/carryon-fabric-1.20.1-2.1.2.7.jar",
+      "hash": "8f3858977becfbc26f67f4a5579881e15e07d69d"
+    },
+    {
+      "path": "mods/Chunky-1.3.146.jar",
+      "hash": "b5672d69dc2b210ab2165a27afc03a424fa2b46a"
+    },
+    {
+      "path": "mods/citresewn-1.2.2+1.20.1.jar",
+      "hash": "1197a13e1c69e808e0c5d992fb344840c99a15d6"
+    },
+    {
+      "path": "mods/cloth-config-11.1.136-fabric.jar",
+      "hash": "d5fe84a0cc9ed5c7290a76ba570e1f8716afecab"
+    },
+    {
+      "path": "mods/cullleaves-fabric-4.1.1+1.20.1.jar",
+      "hash": "f5661248d43457f88b59da54f5e550aeb8f873b7"
+    },
+    {
+      "path": "mods/dynamiclights-v1.9.3-mc1.17-26.2.9-mod.jar",
+      "hash": "4194919ace5fa7764af6f8f0f85500f664e5f0bd"
+    },
+    {
+      "path": "mods/emi-1.1.24+1.20.1+fabric.jar",
+      "hash": "fe02a2fa876cf7a651db39af12d3d2c02d0ae397"
+    },
+    {
+      "path": "mods/fabric-api-0.92.9+1.20.1.jar",
+      "hash": "89c79de1c8e17f3d34fded3a2fe401e7e60a707d"
+    },
+    {
+      "path": "mods/fabric-language-kotlin-1.14.2+kotlin.2.4.21.jar",
+      "hash": "f1d4ab6ecd54d9782521333a87eb50724ecb03e0"
+    },
+    {
+      "path": "mods/FarmersDelight-1.20.1-2.5.7+refabricated.jar",
+      "hash": "151ea7390909107b42c6d17e4d9d5f57486d9c89"
+    },
+    {
+      "path": "mods/ferritecore-6.0.1-fabric.jar",
+      "hash": "8fa3b84fc5860dbc30fdf8cced02af68dffcf3fa"
+    },
+    {
+      "path": "mods/ForgeConfigAPIPort-v8.0.3-1.20.1-Fabric.jar",
+      "hash": "41f146d16a37f62e84e60cab226058d1a87f9cec"
+    },
+    {
+      "path": "mods/ForgeConfigScreens-v8.0.2-1.20.1-Fabric.jar",
+      "hash": "d10defe8ab8ebf93c6adf33ab36bb9dc4e82b825"
+    },
+    {
+      "path": "mods/geckolib-fabric-1.20.1-4.8.5.jar",
+      "hash": "b2b64b9ccf815347d117fe20da8ad49c8aaebbad"
+    },
+    {
+      "path": "mods/InventoryProfilesNext-fabric-1.20-1.10.20.jar",
+      "hash": "e45676c4193d69b0eb0ebdb7881a6daeb36a9b5e"
+    },
+    {
+      "path": "mods/iris-1.7.6+mc1.20.1.jar",
+      "hash": "880c0b9ce38bb4997645793407c1801df83f4233"
+    },
+    {
+      "path": "mods/ironchests-5.0.2-fabric.jar",
+      "hash": "d6a4e18873de5caa6456ee9f95d33b7e6904be5c"
+    },
+    {
+      "path": "mods/Jade-1.20-Fabric-11.13.3.jar",
+      "hash": "cf46f3ddc2a5b9751750671da26b48b20e93836b"
+    },
+    {
+      "path": "mods/jei-1.20.1-fabric-15.20.0.130.jar",
+      "hash": "3a39a843fba06b51f56094750770503f613a2731"
+    },
+    {
+      "path": "mods/libIPN-fabric-1.20-4.0.2.jar",
+      "hash": "c8c4d93037efb226b6bd3264e33df4c010cb111b"
+    },
+    {
+      "path": "mods/libraryferret-fabric-1.20.1-4.0.0.jar",
+      "hash": "edb71f2def846f544db328a87a0478a99b98b5cb"
+    },
+    {
+      "path": "mods/lithium-fabric-mc1.20.1-0.11.4.jar",
+      "hash": "048227ed60a3005cf9fa55880dfe0cf20b0ba680"
+    },
+    {
+      "path": "mods/midnightlib-fabric-1.9.3+1.20.1.jar",
+      "hash": "fe3ad2975295cf1c5eaa47b83d84a9c7a4c00f8f"
+    },
+    {
+      "path": "mods/modmenu-7.2.2.jar",
+      "hash": "099c68feeb74887cbbbd8ce9a27c6123804a2c5a"
+    },
+    {
+      "path": "mods/modmenu-badges-lib-2023.6.1.jar",
+      "hash": "d1d7e28a3e266c693d7bb14ce4e34e4153f540ef"
+    },
+    {
+      "path": "mods/MouseTweaks-fabric-mc1.20-2.26.jar",
+      "hash": "6a6b977e671b1ab625e740fc70fb5300c21bb841"
+    },
+    {
+      "path": "mods/naturalist-5.0pre3+fabric-1.20.1.jar",
+      "hash": "64e82b5d2a2f57c6888b5c307959c5630015262a"
+    },
+    {
+      "path": "mods/NaturesCompass-1.20.1-2.6.0-fabric.jar",
+      "hash": "632368dbfe05d11addc7e6bb6a7a5cc7e60e7828"
+    },
+    {
+      "path": "mods/open-parties-and-claims-fabric-1.20.1-0.33.0.jar",
+      "hash": "f614d51a29c52f285b0ece662c18c861ab57ec1d"
+    },
+    {
+      "path": "mods/oxycarbide-0.2.0-1.20.1-fabric.jar",
+      "hash": "914de9f0ba4474c91b97feb38ec2e4e119c755ad"
+    },
+    {
+      "path": "mods/priceflow-2.1.0.jar",
+      "hash": "e576c60f3976ad6526fe5a14c60a070d202ee968"
+    },
+    {
+      "path": "mods/resourcefullib-fabric-1.20.1-2.1.29.jar",
+      "hash": "e1d85a3100c2f3683a65dca20518e3914d82b0f0"
+    },
+    {
+      "path": "mods/silk-all-1.10.1.jar",
+      "hash": "db808d34e1a41e0216c3df6b612a4f6c604757a6"
+    },
+    {
+      "path": "mods/sodium-fabric-0.5.13+mc1.20.1.jar",
+      "hash": "bcdbf37d9494e405cba210d7a80ed58e756297b5"
+    },
+    {
+      "path": "mods/styled-sidebars-1.1.0+1.20.jar",
+      "hash": "e3d154730d399c8dbf8da695005df94d474132af"
+    },
+    {
+      "path": "mods/waystones-fabric-1.20.1-14.1.21.jar",
+      "hash": "67c5264f0d728185099ace963a08a25bbc946097"
+    },
+    {
+      "path": "mods/xaerominimap-fabric-1.20.1-26.6.0.jar",
+      "hash": "6f51d266bac01f03d8d3a36d3a68c68cb6313ce8"
+    },
+    {
+      "path": "mods/xaeroworldmap-fabric-1.20.1-1.47.0.jar",
+      "hash": "eab3fd66485e245c824de40657877c41df5d247d"
+    },
+    {
+      "path": "mods/yet_another_config_lib_v3-3.6.6+1.20.1-fabric.jar",
+      "hash": "dc5ac6c6c4d1e48e8e520b9a41b41e704e82cf55"
+    },
+    {
+      "path": "mods/zoomify-2.15.2+1.20.1.jar",
+      "hash": "38037defa483b7ee92a979313faf10f27d129174"
+    },
+    {
+      "path": "shaderpacks/BSL_v10.1.8.zip",
+      "hash": "e89818c8827d0131c102fb480c3c3446624db0df"
+    },
+    {
+      "path": "shaderpacks/ComplementaryReimagined_r5.10.zip",
+      "hash": "ce5f303920c12f858c6b4c27a521fe7a1ba70aea"
+    },
+    {
+      "path": "shaderpacks/photon_v1.4.zip",
+      "hash": "96c7730f5891a42e39bbf1f0f5a98fa99628a7fe"
+    }
+  ],
+  "addons": [
+    {
+      "id": "game",
+      "version": "1.20.1"
+    },
+    {
+      "id": "fabric",
+      "version": "0.19.5"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-29",
+  "soldByGroup": {},
+  "soldByItem": {},
+  "recentByGroup": {},
+  "fusedUntil": {},
+  "dailyFactor": {
+    "default": 1.075,
+    "logs": 1.075,
+    "crops": 1.075,
+    "mob_drops": 1.075,
+    "rare_goods": 1.075
+  },
+  "dailyGroupHistory": {
+    "2026-11-28": {}
+  },
+  "dailyItemHistory": {
+    "2026-11-28": {}
+  },
+  "dailyFactorHistory": {
+    "2026-11-28": {
+      "rare_goods": 1.0,
+      "default": 1.0,
+      "crops": 1.0,
+      "logs": 1.0,
+      "mob_drops": 1.0
+    }
+  }
+}

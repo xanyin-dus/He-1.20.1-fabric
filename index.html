@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>文件列表</title>
+</head>
+<body>
+<script>
+fetch(location.href).then(r=>r.text()).then(t=>{
+    let list = t.match(/href="([^"]+)"/g);
+    if(!list) return;
+    let html = "<ul>";
+    list.forEach(i=>{
+        let u = i.replace('href="','').replace('"','');
+        if(u.startsWith('?')||u==='./') return;
+        html += `<li><a href="${u}">${u}</a></li>`
+    })
+    document.body.innerHTML = html+"</ul>";
+})
+</script>
+</body>
+</html>
