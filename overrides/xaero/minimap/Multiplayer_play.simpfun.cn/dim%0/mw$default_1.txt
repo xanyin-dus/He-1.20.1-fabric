@@ -1,7 +1,0 @@
-#
-#waypoint:name:initials:x:y:z:color:disabled:type:set:rotate_on_tp:tp_yaw:visibility_type:destination
-#
-waypoint:gui.xaero_deathpoint:D:104:24:-97:0:false:1:gui.xaero_default:false:0:1:true
-waypoint:gui.xaero_deathpoint_old:D:13:78:-336:0:false:2:gui.xaero_default:false:0:1:true
-waypoint:ack:A:9352:63:-9968:8:false:0:gui.xaero_default:false:0:0:false
-waypoint:gui.xaero_deathpoint_old:D:9464:71:-10012:0:false:2:gui.xaero_default:false:0:1:true
