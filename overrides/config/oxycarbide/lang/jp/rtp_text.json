@@ -1,0 +1,9 @@
+{
+  "searching": "Looking for a suitable teleport target…",
+  "countdown": "Teleporting in %s second(s).",
+  "teleport": "Randomly teleported to %s.",
+  "failed": "Could not find a suitable place, please try again later.",
+  "cooldown": "Random teleport is cooling down: %s second(s).",
+  "busy": "Several players are requesting a random teleport, please try again later.",
+  "cancelled": "Your random teleport request has been cancelled."
+}

@@ -1,0 +1,7 @@
+{
+  "titles": [
+    { "id": "vip", "text": "[VIP]", "color": "gold" },
+    { "id": "member", "text": "[MEMBER]", "color": "green" },
+    { "id": "rainbow", "text": "[RAINBOW]", "color": "#ff0000,#ffff00,#00ff00,#00ffff,#0000ff,#ff00ff" }
+  ]
+}

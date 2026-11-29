@@ -1,0 +1,43 @@
+{
+  "title": "服务器菜单",
+  "rows": 3,
+  "buttons": [
+    {
+      "row": 2,
+      "column": 2,
+      "item": "minecraft:compass",
+      "enchanted": true,
+      "name": "回主城",
+      "lore": [
+        "左键点击执行 /spawn"
+      ],
+      "action": "command",
+      "value": "/spawn"
+    },
+    {
+      "row": 2,
+      "column": 4,
+      "item": "minecraft:paper",
+      "enchanted": false,
+      "name": "说明",
+      "lore": [
+        "这个文件位于 config/oxycarbide/menu/example.json",
+        "照着它改就能做自己的菜单"
+      ],
+      "action": "placeholder",
+      "value": ""
+    },
+    {
+      "row": 2,
+      "column": 6,
+      "item": "minecraft:emerald",
+      "enchanted": false,
+      "name": "打开商店",
+      "lore": [
+        "左键点击执行 /shop"
+      ],
+      "action": "command",
+      "value": "/shop"
+    }
+  ]
+}

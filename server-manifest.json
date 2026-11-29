@@ -11,7 +11,7 @@
     },
     {
       "path": "config/bettervillage_1.properties",
-      "hash": "1134eec866f6d80f878defd1abf2a8c212b8a4fe"
+      "hash": "4ecf95655523a8110fc98db7d220cd37e487be99"
     },
     {
       "path": "config/carryon-client.json",
@@ -51,7 +51,7 @@
     },
     {
       "path": "config/fabric/indigo-renderer.properties",
-      "hash": "47f0c698238f1f5b5c4d7876c8c5118d5ae391d8"
+      "hash": "2da0b7418dd4046c1b2732144bf9618ca87e2bd8"
     },
     {
       "path": "config/farmersdelight-client.toml",
@@ -98,8 +98,12 @@
       "hash": "e2593acfcb9d84fa2c050b145242d28cc28fb25f"
     },
     {
+      "path": "config/inventoryprofilesnext/xuanying的测试世界/villager-trading-config.json",
+      "hash": "e2593acfcb9d84fa2c050b145242d28cc28fb25f"
+    },
+    {
       "path": "config/iris.properties",
-      "hash": "39a2aaa32183cec3dc712ee73f4ebb704c8003e1"
+      "hash": "25dfeb74dd2d0dfbd8e79da10fa84fbb83c6b00c"
     },
     {
       "path": "config/ironchests/chests/barrels/copper.json",
@@ -163,7 +167,7 @@
     },
     {
       "path": "config/ironchests/defaults.properties",
-      "hash": "bc23bd38a5290ef28b9ace5ba92136bedec04c28"
+      "hash": "05fc382352367a24d100fbd058a52db13cad7725"
     },
     {
       "path": "config/ironchests/upgrade_types/copper.json",
@@ -215,7 +219,7 @@
     },
     {
       "path": "config/jade/usernamecache.json",
-      "hash": "485b2af122f6daa7339bfe8409760c1a9eb002f4"
+      "hash": "a374f7780e69e001bec78e3d630bfa0c25e08e87"
     },
     {
       "path": "config/jei/blacklist.cfg",
@@ -243,7 +247,7 @@
     },
     {
       "path": "config/libraryferret_1.properties",
-      "hash": "64c1cedb44335d51c47ecef0a6e9ee3163fb50b4"
+      "hash": "31298387603e9d908ed69eca08aca0b70955a698"
     },
     {
       "path": "config/lithium.properties",
@@ -270,6 +274,530 @@
       "hash": "1e56c5d53fd3002b48f91347143b2b1bbae65eb4"
     },
     {
+      "path": "config/openpartiesandclaims-server.toml",
+      "hash": "2403b310147b8cc04d2376e5ed22abb3d1ec1736"
+    },
+    {
+      "path": "config/oxycarbide/globalshop_default.json",
+      "hash": "985650a03f5a5b0dd4021ff5b0db1d699a70c9df"
+    },
+    {
+      "path": "config/oxycarbide/lang/en/back_text.json",
+      "hash": "030e8233aeafe47b68756c5292802ead7bd361f4"
+    },
+    {
+      "path": "config/oxycarbide/lang/en/claim_text.json",
+      "hash": "57dbe1d3bfc940376da1ea1e22d8280bf08eddb1"
+    },
+    {
+      "path": "config/oxycarbide/lang/en/hat_text.json",
+      "hash": "fccf86f732c45185a04ade056931f3867dbc769e"
+    },
+    {
+      "path": "config/oxycarbide/lang/en/home_text.json",
+      "hash": "faf4f0ca6faa0f8164073c1f4112febc3e702ebc"
+    },
+    {
+      "path": "config/oxycarbide/lang/en/login_text.json",
+      "hash": "8512b80ba0d0fa87917add6fa59ed210d12b8a31"
+    },
+    {
+      "path": "config/oxycarbide/lang/en/market_text.json",
+      "hash": "853252ce26c482e0c1a6f9e48f183cc111ab5dce"
+    },
+    {
+      "path": "config/oxycarbide/lang/en/menu_text.json",
+      "hash": "ae529c0cbc40e8ae7f9a7b8072b8febe174ad8c5"
+    },
+    {
+      "path": "config/oxycarbide/lang/en/mute_text.json",
+      "hash": "16da554b62fc812b55645285787ee0ae0670bbec"
+    },
+    {
+      "path": "config/oxycarbide/lang/en/nickname_text.json",
+      "hash": "e851ac273082e86e9e8c1626249085d221aad9c0"
+    },
+    {
+      "path": "config/oxycarbide/lang/en/rtp_text.json",
+      "hash": "aa13e55ff499bcd354e31e48ec493d1afc25573f"
+    },
+    {
+      "path": "config/oxycarbide/lang/en/shop_text.json",
+      "hash": "7fdadaab3a6b5400c18e9ac44d07da2fa5bae46a"
+    },
+    {
+      "path": "config/oxycarbide/lang/en/spawn_text.json",
+      "hash": "725a75a63e5acaffa1bad4bea77fa91b13410321"
+    },
+    {
+      "path": "config/oxycarbide/lang/en/sptreasury_text.json",
+      "hash": "416632430f7c0d95cda3d8ed858c27ef96752bd1"
+    },
+    {
+      "path": "config/oxycarbide/lang/en/sweep_text.json",
+      "hash": "37ebbf3ea9a2531c8b8d8a83e037aa3eb8210c7f"
+    },
+    {
+      "path": "config/oxycarbide/lang/en/title_text.json",
+      "hash": "74769dc5ea218afc660cfe1ba136156e6d842a52"
+    },
+    {
+      "path": "config/oxycarbide/lang/en/tpa_text.json",
+      "hash": "23a7f079b67f4b38fd64527c3e30eac519f86a02"
+    },
+    {
+      "path": "config/oxycarbide/lang/en/treasury_text.json",
+      "hash": "d993e7d00d077424fe9245668b987c33cec725f6"
+    },
+    {
+      "path": "config/oxycarbide/lang/en/warp_text.json",
+      "hash": "6383b78e738cf872cb538605c3d76f076fa87efb"
+    },
+    {
+      "path": "config/oxycarbide/lang/es/back_text.json",
+      "hash": "030e8233aeafe47b68756c5292802ead7bd361f4"
+    },
+    {
+      "path": "config/oxycarbide/lang/es/claim_text.json",
+      "hash": "57dbe1d3bfc940376da1ea1e22d8280bf08eddb1"
+    },
+    {
+      "path": "config/oxycarbide/lang/es/hat_text.json",
+      "hash": "fccf86f732c45185a04ade056931f3867dbc769e"
+    },
+    {
+      "path": "config/oxycarbide/lang/es/home_text.json",
+      "hash": "faf4f0ca6faa0f8164073c1f4112febc3e702ebc"
+    },
+    {
+      "path": "config/oxycarbide/lang/es/login_text.json",
+      "hash": "8512b80ba0d0fa87917add6fa59ed210d12b8a31"
+    },
+    {
+      "path": "config/oxycarbide/lang/es/market_text.json",
+      "hash": "853252ce26c482e0c1a6f9e48f183cc111ab5dce"
+    },
+    {
+      "path": "config/oxycarbide/lang/es/menu_text.json",
+      "hash": "ae529c0cbc40e8ae7f9a7b8072b8febe174ad8c5"
+    },
+    {
+      "path": "config/oxycarbide/lang/es/mute_text.json",
+      "hash": "16da554b62fc812b55645285787ee0ae0670bbec"
+    },
+    {
+      "path": "config/oxycarbide/lang/es/nickname_text.json",
+      "hash": "e851ac273082e86e9e8c1626249085d221aad9c0"
+    },
+    {
+      "path": "config/oxycarbide/lang/es/rtp_text.json",
+      "hash": "aa13e55ff499bcd354e31e48ec493d1afc25573f"
+    },
+    {
+      "path": "config/oxycarbide/lang/es/shop_text.json",
+      "hash": "7fdadaab3a6b5400c18e9ac44d07da2fa5bae46a"
+    },
+    {
+      "path": "config/oxycarbide/lang/es/spawn_text.json",
+      "hash": "725a75a63e5acaffa1bad4bea77fa91b13410321"
+    },
+    {
+      "path": "config/oxycarbide/lang/es/sptreasury_text.json",
+      "hash": "416632430f7c0d95cda3d8ed858c27ef96752bd1"
+    },
+    {
+      "path": "config/oxycarbide/lang/es/sweep_text.json",
+      "hash": "37ebbf3ea9a2531c8b8d8a83e037aa3eb8210c7f"
+    },
+    {
+      "path": "config/oxycarbide/lang/es/title_text.json",
+      "hash": "74769dc5ea218afc660cfe1ba136156e6d842a52"
+    },
+    {
+      "path": "config/oxycarbide/lang/es/tpa_text.json",
+      "hash": "23a7f079b67f4b38fd64527c3e30eac519f86a02"
+    },
+    {
+      "path": "config/oxycarbide/lang/es/treasury_text.json",
+      "hash": "d993e7d00d077424fe9245668b987c33cec725f6"
+    },
+    {
+      "path": "config/oxycarbide/lang/es/warp_text.json",
+      "hash": "6383b78e738cf872cb538605c3d76f076fa87efb"
+    },
+    {
+      "path": "config/oxycarbide/lang/fr/back_text.json",
+      "hash": "030e8233aeafe47b68756c5292802ead7bd361f4"
+    },
+    {
+      "path": "config/oxycarbide/lang/fr/claim_text.json",
+      "hash": "57dbe1d3bfc940376da1ea1e22d8280bf08eddb1"
+    },
+    {
+      "path": "config/oxycarbide/lang/fr/hat_text.json",
+      "hash": "fccf86f732c45185a04ade056931f3867dbc769e"
+    },
+    {
+      "path": "config/oxycarbide/lang/fr/home_text.json",
+      "hash": "faf4f0ca6faa0f8164073c1f4112febc3e702ebc"
+    },
+    {
+      "path": "config/oxycarbide/lang/fr/login_text.json",
+      "hash": "8512b80ba0d0fa87917add6fa59ed210d12b8a31"
+    },
+    {
+      "path": "config/oxycarbide/lang/fr/market_text.json",
+      "hash": "853252ce26c482e0c1a6f9e48f183cc111ab5dce"
+    },
+    {
+      "path": "config/oxycarbide/lang/fr/menu_text.json",
+      "hash": "ae529c0cbc40e8ae7f9a7b8072b8febe174ad8c5"
+    },
+    {
+      "path": "config/oxycarbide/lang/fr/mute_text.json",
+      "hash": "16da554b62fc812b55645285787ee0ae0670bbec"
+    },
+    {
+      "path": "config/oxycarbide/lang/fr/nickname_text.json",
+      "hash": "e851ac273082e86e9e8c1626249085d221aad9c0"
+    },
+    {
+      "path": "config/oxycarbide/lang/fr/rtp_text.json",
+      "hash": "aa13e55ff499bcd354e31e48ec493d1afc25573f"
+    },
+    {
+      "path": "config/oxycarbide/lang/fr/shop_text.json",
+      "hash": "7fdadaab3a6b5400c18e9ac44d07da2fa5bae46a"
+    },
+    {
+      "path": "config/oxycarbide/lang/fr/spawn_text.json",
+      "hash": "725a75a63e5acaffa1bad4bea77fa91b13410321"
+    },
+    {
+      "path": "config/oxycarbide/lang/fr/sptreasury_text.json",
+      "hash": "416632430f7c0d95cda3d8ed858c27ef96752bd1"
+    },
+    {
+      "path": "config/oxycarbide/lang/fr/sweep_text.json",
+      "hash": "37ebbf3ea9a2531c8b8d8a83e037aa3eb8210c7f"
+    },
+    {
+      "path": "config/oxycarbide/lang/fr/title_text.json",
+      "hash": "74769dc5ea218afc660cfe1ba136156e6d842a52"
+    },
+    {
+      "path": "config/oxycarbide/lang/fr/tpa_text.json",
+      "hash": "23a7f079b67f4b38fd64527c3e30eac519f86a02"
+    },
+    {
+      "path": "config/oxycarbide/lang/fr/treasury_text.json",
+      "hash": "d993e7d00d077424fe9245668b987c33cec725f6"
+    },
+    {
+      "path": "config/oxycarbide/lang/fr/warp_text.json",
+      "hash": "6383b78e738cf872cb538605c3d76f076fa87efb"
+    },
+    {
+      "path": "config/oxycarbide/lang/it/back_text.json",
+      "hash": "030e8233aeafe47b68756c5292802ead7bd361f4"
+    },
+    {
+      "path": "config/oxycarbide/lang/it/claim_text.json",
+      "hash": "57dbe1d3bfc940376da1ea1e22d8280bf08eddb1"
+    },
+    {
+      "path": "config/oxycarbide/lang/it/hat_text.json",
+      "hash": "fccf86f732c45185a04ade056931f3867dbc769e"
+    },
+    {
+      "path": "config/oxycarbide/lang/it/home_text.json",
+      "hash": "faf4f0ca6faa0f8164073c1f4112febc3e702ebc"
+    },
+    {
+      "path": "config/oxycarbide/lang/it/login_text.json",
+      "hash": "8512b80ba0d0fa87917add6fa59ed210d12b8a31"
+    },
+    {
+      "path": "config/oxycarbide/lang/it/market_text.json",
+      "hash": "853252ce26c482e0c1a6f9e48f183cc111ab5dce"
+    },
+    {
+      "path": "config/oxycarbide/lang/it/menu_text.json",
+      "hash": "ae529c0cbc40e8ae7f9a7b8072b8febe174ad8c5"
+    },
+    {
+      "path": "config/oxycarbide/lang/it/mute_text.json",
+      "hash": "16da554b62fc812b55645285787ee0ae0670bbec"
+    },
+    {
+      "path": "config/oxycarbide/lang/it/nickname_text.json",
+      "hash": "e851ac273082e86e9e8c1626249085d221aad9c0"
+    },
+    {
+      "path": "config/oxycarbide/lang/it/rtp_text.json",
+      "hash": "aa13e55ff499bcd354e31e48ec493d1afc25573f"
+    },
+    {
+      "path": "config/oxycarbide/lang/it/shop_text.json",
+      "hash": "7fdadaab3a6b5400c18e9ac44d07da2fa5bae46a"
+    },
+    {
+      "path": "config/oxycarbide/lang/it/spawn_text.json",
+      "hash": "725a75a63e5acaffa1bad4bea77fa91b13410321"
+    },
+    {
+      "path": "config/oxycarbide/lang/it/sptreasury_text.json",
+      "hash": "416632430f7c0d95cda3d8ed858c27ef96752bd1"
+    },
+    {
+      "path": "config/oxycarbide/lang/it/sweep_text.json",
+      "hash": "37ebbf3ea9a2531c8b8d8a83e037aa3eb8210c7f"
+    },
+    {
+      "path": "config/oxycarbide/lang/it/title_text.json",
+      "hash": "74769dc5ea218afc660cfe1ba136156e6d842a52"
+    },
+    {
+      "path": "config/oxycarbide/lang/it/tpa_text.json",
+      "hash": "23a7f079b67f4b38fd64527c3e30eac519f86a02"
+    },
+    {
+      "path": "config/oxycarbide/lang/it/treasury_text.json",
+      "hash": "d993e7d00d077424fe9245668b987c33cec725f6"
+    },
+    {
+      "path": "config/oxycarbide/lang/it/warp_text.json",
+      "hash": "6383b78e738cf872cb538605c3d76f076fa87efb"
+    },
+    {
+      "path": "config/oxycarbide/lang/jp/back_text.json",
+      "hash": "030e8233aeafe47b68756c5292802ead7bd361f4"
+    },
+    {
+      "path": "config/oxycarbide/lang/jp/claim_text.json",
+      "hash": "57dbe1d3bfc940376da1ea1e22d8280bf08eddb1"
+    },
+    {
+      "path": "config/oxycarbide/lang/jp/hat_text.json",
+      "hash": "fccf86f732c45185a04ade056931f3867dbc769e"
+    },
+    {
+      "path": "config/oxycarbide/lang/jp/home_text.json",
+      "hash": "faf4f0ca6faa0f8164073c1f4112febc3e702ebc"
+    },
+    {
+      "path": "config/oxycarbide/lang/jp/login_text.json",
+      "hash": "8512b80ba0d0fa87917add6fa59ed210d12b8a31"
+    },
+    {
+      "path": "config/oxycarbide/lang/jp/market_text.json",
+      "hash": "853252ce26c482e0c1a6f9e48f183cc111ab5dce"
+    },
+    {
+      "path": "config/oxycarbide/lang/jp/menu_text.json",
+      "hash": "ae529c0cbc40e8ae7f9a7b8072b8febe174ad8c5"
+    },
+    {
+      "path": "config/oxycarbide/lang/jp/mute_text.json",
+      "hash": "16da554b62fc812b55645285787ee0ae0670bbec"
+    },
+    {
+      "path": "config/oxycarbide/lang/jp/nickname_text.json",
+      "hash": "e851ac273082e86e9e8c1626249085d221aad9c0"
+    },
+    {
+      "path": "config/oxycarbide/lang/jp/rtp_text.json",
+      "hash": "aa13e55ff499bcd354e31e48ec493d1afc25573f"
+    },
+    {
+      "path": "config/oxycarbide/lang/jp/shop_text.json",
+      "hash": "7fdadaab3a6b5400c18e9ac44d07da2fa5bae46a"
+    },
+    {
+      "path": "config/oxycarbide/lang/jp/spawn_text.json",
+      "hash": "725a75a63e5acaffa1bad4bea77fa91b13410321"
+    },
+    {
+      "path": "config/oxycarbide/lang/jp/sptreasury_text.json",
+      "hash": "416632430f7c0d95cda3d8ed858c27ef96752bd1"
+    },
+    {
+      "path": "config/oxycarbide/lang/jp/sweep_text.json",
+      "hash": "37ebbf3ea9a2531c8b8d8a83e037aa3eb8210c7f"
+    },
+    {
+      "path": "config/oxycarbide/lang/jp/title_text.json",
+      "hash": "74769dc5ea218afc660cfe1ba136156e6d842a52"
+    },
+    {
+      "path": "config/oxycarbide/lang/jp/tpa_text.json",
+      "hash": "23a7f079b67f4b38fd64527c3e30eac519f86a02"
+    },
+    {
+      "path": "config/oxycarbide/lang/jp/treasury_text.json",
+      "hash": "d993e7d00d077424fe9245668b987c33cec725f6"
+    },
+    {
+      "path": "config/oxycarbide/lang/jp/warp_text.json",
+      "hash": "6383b78e738cf872cb538605c3d76f076fa87efb"
+    },
+    {
+      "path": "config/oxycarbide/lang/ru/back_text.json",
+      "hash": "030e8233aeafe47b68756c5292802ead7bd361f4"
+    },
+    {
+      "path": "config/oxycarbide/lang/ru/claim_text.json",
+      "hash": "57dbe1d3bfc940376da1ea1e22d8280bf08eddb1"
+    },
+    {
+      "path": "config/oxycarbide/lang/ru/hat_text.json",
+      "hash": "fccf86f732c45185a04ade056931f3867dbc769e"
+    },
+    {
+      "path": "config/oxycarbide/lang/ru/home_text.json",
+      "hash": "faf4f0ca6faa0f8164073c1f4112febc3e702ebc"
+    },
+    {
+      "path": "config/oxycarbide/lang/ru/login_text.json",
+      "hash": "8512b80ba0d0fa87917add6fa59ed210d12b8a31"
+    },
+    {
+      "path": "config/oxycarbide/lang/ru/market_text.json",
+      "hash": "853252ce26c482e0c1a6f9e48f183cc111ab5dce"
+    },
+    {
+      "path": "config/oxycarbide/lang/ru/menu_text.json",
+      "hash": "ae529c0cbc40e8ae7f9a7b8072b8febe174ad8c5"
+    },
+    {
+      "path": "config/oxycarbide/lang/ru/mute_text.json",
+      "hash": "16da554b62fc812b55645285787ee0ae0670bbec"
+    },
+    {
+      "path": "config/oxycarbide/lang/ru/nickname_text.json",
+      "hash": "e851ac273082e86e9e8c1626249085d221aad9c0"
+    },
+    {
+      "path": "config/oxycarbide/lang/ru/rtp_text.json",
+      "hash": "aa13e55ff499bcd354e31e48ec493d1afc25573f"
+    },
+    {
+      "path": "config/oxycarbide/lang/ru/shop_text.json",
+      "hash": "7fdadaab3a6b5400c18e9ac44d07da2fa5bae46a"
+    },
+    {
+      "path": "config/oxycarbide/lang/ru/spawn_text.json",
+      "hash": "725a75a63e5acaffa1bad4bea77fa91b13410321"
+    },
+    {
+      "path": "config/oxycarbide/lang/ru/sptreasury_text.json",
+      "hash": "416632430f7c0d95cda3d8ed858c27ef96752bd1"
+    },
+    {
+      "path": "config/oxycarbide/lang/ru/sweep_text.json",
+      "hash": "37ebbf3ea9a2531c8b8d8a83e037aa3eb8210c7f"
+    },
+    {
+      "path": "config/oxycarbide/lang/ru/title_text.json",
+      "hash": "74769dc5ea218afc660cfe1ba136156e6d842a52"
+    },
+    {
+      "path": "config/oxycarbide/lang/ru/tpa_text.json",
+      "hash": "23a7f079b67f4b38fd64527c3e30eac519f86a02"
+    },
+    {
+      "path": "config/oxycarbide/lang/ru/treasury_text.json",
+      "hash": "d993e7d00d077424fe9245668b987c33cec725f6"
+    },
+    {
+      "path": "config/oxycarbide/lang/ru/warp_text.json",
+      "hash": "6383b78e738cf872cb538605c3d76f076fa87efb"
+    },
+    {
+      "path": "config/oxycarbide/lang/zh/back_text.json",
+      "hash": "3adba5a0b70ab1ae3f34a302684bc8a70e3878f8"
+    },
+    {
+      "path": "config/oxycarbide/lang/zh/claim_text.json",
+      "hash": "d5253f2a12399c6b455de379c16917c0ff029bbb"
+    },
+    {
+      "path": "config/oxycarbide/lang/zh/hat_text.json",
+      "hash": "9697caa427979ba0420012e76e58bc1439255dfb"
+    },
+    {
+      "path": "config/oxycarbide/lang/zh/home_text.json",
+      "hash": "12ce01080a145da1fa3e05cee1d16f3a5454fd59"
+    },
+    {
+      "path": "config/oxycarbide/lang/zh/login_text.json",
+      "hash": "c2b07e32b797ee7b9f6b8a049c86a6035b68a2d6"
+    },
+    {
+      "path": "config/oxycarbide/lang/zh/market_text.json",
+      "hash": "bb119b9ef1e3c4c082d2deab3e1ab346c4c427d3"
+    },
+    {
+      "path": "config/oxycarbide/lang/zh/menu_text.json",
+      "hash": "693461874eadf74465dbd140a0fa187659c5e060"
+    },
+    {
+      "path": "config/oxycarbide/lang/zh/mute_text.json",
+      "hash": "1beca7fad467f50845b623094dbf9f0080d418a9"
+    },
+    {
+      "path": "config/oxycarbide/lang/zh/nickname_text.json",
+      "hash": "9e38236e548b32ee5e88f4d42c3d04223bf5ff8f"
+    },
+    {
+      "path": "config/oxycarbide/lang/zh/rtp_text.json",
+      "hash": "0e6d1e4b0406de60ffc900badb09367c7377dc23"
+    },
+    {
+      "path": "config/oxycarbide/lang/zh/shop_text.json",
+      "hash": "fcbf683baaecaf89c4b720029c5ca8d3554f5331"
+    },
+    {
+      "path": "config/oxycarbide/lang/zh/spawn_text.json",
+      "hash": "c5dd18b01bbdccc4745bfd973559ede5c18b86b4"
+    },
+    {
+      "path": "config/oxycarbide/lang/zh/sptreasury_text.json",
+      "hash": "44ef29aa699594a1677a17db475e803cb40d33eb"
+    },
+    {
+      "path": "config/oxycarbide/lang/zh/sweep_text.json",
+      "hash": "9fd5180ab65750b28606442df0260a3c039a9f4e"
+    },
+    {
+      "path": "config/oxycarbide/lang/zh/title_text.json",
+      "hash": "7d6f940ce5ece90adc6c76a06312617b7811154e"
+    },
+    {
+      "path": "config/oxycarbide/lang/zh/tpa_text.json",
+      "hash": "b869ff1c4fda155ce07a2429c9305c481de92dac"
+    },
+    {
+      "path": "config/oxycarbide/lang/zh/treasury_text.json",
+      "hash": "350d956d1bc7616766d3c7cf04e3e3d344492eff"
+    },
+    {
+      "path": "config/oxycarbide/lang/zh/warp_text.json",
+      "hash": "32a66be56a5f17c3537cb0f099a3d26d7670aadf"
+    },
+    {
+      "path": "config/oxycarbide/menu/example.json",
+      "hash": "9be3edf572b095f1b380e236a7d4005c7f292046"
+    },
+    {
+      "path": "config/oxycarbide/shop/config/example.json",
+      "hash": "ce90f9910fa1cd9c96d991f065d11244b8ba0a47"
+    },
+    {
+      "path": "config/oxycarbide/title/titles.json",
+      "hash": "9124db9add1a23aaf6e354b96243c94d1894d2a3"
+    },
+    {
       "path": "config/oxycarbide.json",
       "hash": "4ac63642a5fa052ca43948bc03875da47a7c0f47"
     },
@@ -292,6 +820,26 @@
     {
       "path": "config/sodium-options.json",
       "hash": "80347d5c8759ff18d8d0af35b0ad9719f8768926"
+    },
+    {
+      "path": "config/styled-sidebars/config.json",
+      "hash": "476ff1e3d7bd909a7ef7fb71536e60fcc77aa8eb"
+    },
+    {
+      "path": "config/styled-sidebars/styles/default.json",
+      "hash": "89ad2db0ad049d1d4a343d99740bd6cb08ea0e09"
+    },
+    {
+      "path": "config/styled-sidebars/styles/disable.json",
+      "hash": "da674af25497fb991e5808486a945b3a7c61d573"
+    },
+    {
+      "path": "config/styled-sidebars/styles/pages.json",
+      "hash": "5128916c4d74003a116c2ca667b64293ea72a69a"
+    },
+    {
+      "path": "config/styled-sidebars/styles/scrolling.json",
+      "hash": "1920bd1fc944b4559e0ffa0e29219e0f299956de"
     },
     {
       "path": "config/waystones-common.toml",
@@ -372,10 +920,6 @@
     {
       "path": "config/zoomify.json",
       "hash": "d9a9878c8753f2580a0b43eb6afd7c6dfec31902"
-    },
-    {
-      "path": "emi.json",
-      "hash": "1942b7107bf57b3527ef7be12bfc3a99d6b3035e"
     },
     {
       "path": "mods/appleskin-fabric-mc1.20.1-2.5.2.jar",

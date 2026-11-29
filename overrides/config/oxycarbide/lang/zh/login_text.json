@@ -1,0 +1,10 @@
+{
+  "welcome": "欢迎使用Oxycarbide，集服务器管理指令于一体",
+  "prompt_register": "请使用/login \u003c用户名\u003e \u003c密码\u003e(或是单\u003c密码\u003e简单登录模式)设置你的登录信息，若未设置 %s 秒后将自动退出服务器！",
+  "prompt_login": "请使用/login \u003c用户名\u003e \u003c密码\u003e(或是单\u003c密码\u003e简单登录模式)登录，%s 秒后将自动退出服务器",
+  "success": "欢迎您！%s",
+  "wrong": "用户名或密码错误",
+  "username_taken": "该用户名已被占用",
+  "mode_normal_hint": "当前为普通模式，请使用 /login \u003c用户名\u003e \u003c密码\u003e",
+  "mode_simple_hint": "当前为简单模式，请使用 /login \u003c密码\u003e"
+}

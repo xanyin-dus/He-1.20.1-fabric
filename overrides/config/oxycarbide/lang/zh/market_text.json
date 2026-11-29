@@ -1,0 +1,12 @@
+{
+  "sell_success": "您的%s已成功上架，售价%s%s，交易id为:%s",
+  "empty_hand": "你手中没有物品",
+  "pulled": "已撤回交易 %s",
+  "success": "交易成功",
+  "bought": "%s购买了你的商品，你获得了%s%s",
+  "race": "无法交易：商品已被他人购买",
+  "expired": "该交易已过期，已从市场移除",
+  "insufficient": "余额不足，需要 %s %s",
+  "inventory_full": "背包已满，物品已掉落在脚下",
+  "pending_delivered": "已取回市场返还的 %s 件物品"
+}

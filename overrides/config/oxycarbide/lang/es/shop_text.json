@@ -1,0 +1,8 @@
+{
+  "buy_success": "Bought %s \"%s\" for %s %s.",
+  "buy_insufficient": "Not enough money, you need %s %s.",
+  "inventory_full": "Your inventory is full, the item was dropped at your feet.",
+  "sell_success": "Sold %s \"%s\" for %s %s.",
+  "sell_missing": "You don\u0027t have enough \"%s\" (need %s).",
+  "command_success": "Purchased \"%s\" and the command has been run."
+}

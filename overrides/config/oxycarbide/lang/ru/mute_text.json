@@ -1,0 +1,11 @@
+{
+  "muted": "Muted %s for %s second(s).",
+  "muted_permanent": "Permanently muted %s.",
+  "unmuted": "Unmuted %s.",
+  "not_muted": "%s is not muted.",
+  "received": "You have been muted for %s second(s).",
+  "received_permanent": "You have been permanently muted.",
+  "lifted": "Your mute has been lifted.",
+  "blocked": "You are muted for another %s second(s).",
+  "blocked_permanent": "You are permanently muted and cannot send chat messages."
+}

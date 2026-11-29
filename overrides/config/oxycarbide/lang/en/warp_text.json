@@ -1,0 +1,16 @@
+{
+  "set": "Warp \"%s\" has been set at %s.",
+  "exists": "A warp named \"%s\" already exists.",
+  "limit": "You can only set up to %s warps.",
+  "not_found": "There is no warp named \"%s\".",
+  "deleted": "Warp \"%s\" has been deleted.",
+  "teleport": "Teleported to warp \"%s\".",
+  "dimension_missing": "Warp \"%s\" is in dimension \"%s\", which does not exist.",
+  "renamed": "Warp \"%s\" has been renamed to \"%s\".",
+  "rename_exists": "A warp named \"%s\" already exists.",
+  "name_too_long": "The warp name is too long (max %s characters).",
+  "not_owner": "You are not the creator of warp \"%s\".",
+  "create_no_permission": "Only operators can create warps.",
+  "edit_no_permission": "Only operators can rename warps.",
+  "delete_no_permission": "Only operators can delete warps."
+}

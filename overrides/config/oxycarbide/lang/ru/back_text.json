@@ -1,0 +1,5 @@
+{
+  "none": "There is no position to return to.",
+  "teleport": "Teleported back to your previous position.",
+  "dimension_missing": "The dimension \"%s\" of your previous position does not exist."
+}

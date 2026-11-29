@@ -1,0 +1,40 @@
+{
+  "title": "示例商店",
+  "rows": 3,
+  "items": [
+    {
+      "row": 2,
+      "column": 2,
+      "display": "minecraft:diamond",
+      "enchanted": true,
+      "name": "钻石",
+      "lore": [
+        "示例：左键购买"
+      ],
+      "type": "buy",
+      "item": "minecraft:diamond",
+      "amount": 1,
+      "price": 100,
+      "currency": "normal",
+      "target": "",
+      "command": ""
+    },
+    {
+      "row": 2,
+      "column": 4,
+      "display": "minecraft:emerald",
+      "enchanted": false,
+      "name": "绿宝石",
+      "lore": [
+        "示例：左键出售"
+      ],
+      "type": "sell",
+      "item": "minecraft:emerald",
+      "amount": 1,
+      "price": 50,
+      "currency": "normal",
+      "target": "",
+      "command": ""
+    }
+  ]
+}

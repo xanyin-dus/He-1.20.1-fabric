@@ -1,0 +1,7 @@
+{
+  "set": "Your chat nickname is now \"%s\".",
+  "set_other": "Set the nickname of %s to \"%s\".",
+  "received": "Your nickname has been set to \"%s\".",
+  "invalid": "The nickname must be between 1 and %s characters.",
+  "target_not_found": "Player %s could not be found."
+}

@@ -1,0 +1,7 @@
+{
+  "insufficient": "%s 的「%s」余额不足（当前 %s）",
+  "transfer_disabled": "服务器未允许玩家之间转账特殊货币",
+  "self": "不能向自己转账",
+  "transferred": "已向 %s 转账 %s 个「%s」",
+  "received": "收到来自 %s 的 %s 个「%s」"
+}

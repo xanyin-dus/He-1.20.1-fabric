@@ -1,0 +1,12 @@
+{
+  "sell_success": "Listed %s for %s %s, trade id: %s.",
+  "empty_hand": "You are not holding any item.",
+  "pulled": "Listing %s has been withdrawn.",
+  "success": "Trade successful.",
+  "bought": "%s bought your item, you received %s %s.",
+  "race": "Cannot trade: the item was already bought by someone else.",
+  "expired": "This listing has expired and was removed.",
+  "insufficient": "Not enough money, you need %s %s.",
+  "inventory_full": "Your inventory is full, the item was dropped at your feet.",
+  "pending_delivered": "Received %s returned market item(s)."
+}

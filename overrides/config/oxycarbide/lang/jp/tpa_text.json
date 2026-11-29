@@ -1,0 +1,18 @@
+{
+  "self": "You cannot send a teleport request to yourself.",
+  "target_not_found": "Player %s could not be found.",
+  "target_busy": "That player has too many pending teleport requests, please try again later.",
+  "request_sent": "Teleport request sent to %s.",
+  "incoming": "%s wants to teleport to you, %s %s",
+  "incoming_here": "%s wants you to teleport to them, %s %s",
+  "auto_deny": "The request will be denied automatically in %s second(s).",
+  "accepted": "The other player accepted your request.",
+  "denied": "The other player denied your request.",
+  "accepted_self": "You accepted the teleport request.",
+  "denied_self": "You denied the teleport request.",
+  "timeout": "The teleport request timed out and was denied automatically.",
+  "countdown": "Teleporting in %s second(s).",
+  "cooldown": "Teleport requests are cooling down: %s second(s).",
+  "target_offline": "The other player went offline, the teleport was cancelled.",
+  "teleported": "Teleported to %s."
+}

@@ -1,0 +1,16 @@
+{
+  "disabled": "The title feature is disabled.",
+  "not_found": "Title %s could not be found.",
+  "created": "Created the title %s.",
+  "create_failed": "Could not create the title: %s already exists, or the id is not valid (letters and digits only).",
+  "invalid_color": "Invalid colour: %s",
+  "obtained": "You received the title %s.",
+  "granted": "Gave the title %s to %s.",
+  "already_owned": "That player already owns this title.",
+  "worn": "Now wearing the title %s.",
+  "not_owned": "You do not own that title.",
+  "cleared": "Title removed.",
+  "target_missing": "Player %s could not be found.",
+  "current": "Current title: %s",
+  "none": "You are not wearing a title."
+}

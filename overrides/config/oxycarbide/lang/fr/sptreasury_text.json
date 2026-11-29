@@ -1,0 +1,7 @@
+{
+  "insufficient": "%s does not have enough \"%s\" (current: %s).",
+  "transfer_disabled": "Player-to-player special currency transfers are disabled.",
+  "self": "You cannot transfer money to yourself.",
+  "transferred": "Transferred to %s: %s %s.",
+  "received": "Received from %s: %s %s."
+}

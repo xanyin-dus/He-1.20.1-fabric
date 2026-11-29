@@ -1,0 +1,13 @@
+{
+  "account": "账户：%s，你的账户上有%s余额：%s",
+  "account_currency": "，%s余额：%s",
+  "player_not_found": "找不到玩家 %s",
+  "added": "已为 %s 添加 %s %s",
+  "cut": "已从 %s 的账户扣除 %s %s",
+  "insufficient": "%s 的余额不足（当前 %s）",
+  "transfer_disabled": "服务器未允许玩家之间转账",
+  "self": "不能向自己转账",
+  "limit": "单次转账不能超过 %s %s",
+  "transferred": "已向 %s 转账 %s %s",
+  "received": "收到来自 %s 的 %s %s"
+}

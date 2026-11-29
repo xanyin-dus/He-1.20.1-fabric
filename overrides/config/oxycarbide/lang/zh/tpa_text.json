@@ -1,0 +1,18 @@
+{
+  "self": "你不能向自己发送传送请求",
+  "target_not_found": "找不到玩家 %s",
+  "target_busy": "对方的待处理传送请求过多，请稍后再试",
+  "request_sent": "已向 %s 发送传送请求",
+  "incoming": "%s 正请求传送到你的位置，%s %s",
+  "incoming_here": "%s 正请求你传送到他的位置，%s %s",
+  "auto_deny": "请求将在 %s 秒后自动拒绝",
+  "accepted": "对方同意了你的请求",
+  "denied": "对方拒绝了你的请求",
+  "accepted_self": "你同意了该传送请求",
+  "denied_self": "你拒绝了该传送请求",
+  "timeout": "传送请求已超时，已自动拒绝",
+  "countdown": "传送将会在 %s 秒后开始",
+  "cooldown": "传送请求正在冷却：%s 秒",
+  "target_offline": "对方已离线，传送请求已取消",
+  "teleported": "已传送到 %s 的位置"
+}

@@ -1,0 +1,39 @@
+{
+  "title": "世界市场",
+  "rows": 6,
+  "previous": {
+    "row": 1,
+    "column": 1,
+    "display": "minecraft:paper",
+    "enchanted": false,
+    "name": "上一页",
+    "lore": [
+      "点击查看上一页"
+    ],
+    "type": "placeholder",
+    "item": "",
+    "amount": 1,
+    "price": 0,
+    "currency": "normal",
+    "target": "",
+    "command": ""
+  },
+  "next": {
+    "row": 1,
+    "column": 1,
+    "display": "minecraft:paper",
+    "enchanted": false,
+    "name": "下一页",
+    "lore": [
+      "点击查看下一页"
+    ],
+    "type": "placeholder",
+    "item": "",
+    "amount": 1,
+    "price": 0,
+    "currency": "normal",
+    "target": "",
+    "command": ""
+  },
+  "frame": []
+}

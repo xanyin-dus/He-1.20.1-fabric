@@ -1,0 +1,6 @@
+{
+  "clear": "Cleared %s dropped item(s)!",
+  "clear_entity": "Cleared %s dropped item(s) (and %s monster(s), monster mode)!",
+  "countdown": "Dropped items will be cleared in %s second(s)",
+  "smart": "Too many dropped items; cleared %s automatically!"
+}

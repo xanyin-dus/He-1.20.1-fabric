@@ -1,0 +1,10 @@
+{
+  "welcome": "Welcome to Oxycarbide, your all-in-one server management mod.",
+  "prompt_register": "Use /login \u003cusername\u003e \u003cpassword\u003e (or \u003cpassword\u003e only in simple mode) to set your login, otherwise you will be kicked in %s second(s)!",
+  "prompt_login": "Use /login \u003cusername\u003e \u003cpassword\u003e (or \u003cpassword\u003e only in simple mode) to log in, otherwise you will be kicked in %s second(s).",
+  "success": "Welcome, %s!",
+  "wrong": "Wrong username or password.",
+  "username_taken": "That username is already taken.",
+  "mode_normal_hint": "This server uses normal mode, use /login \u003cusername\u003e \u003cpassword\u003e.",
+  "mode_simple_hint": "This server uses simple mode, use /login \u003cpassword\u003e."
+}
