@@ -1,7 +1,7 @@
 {
   "name": "HE-1.20.1-Fabric",
   "author": "SoggySailor",
-  "version": "2.1",
+  "version": "2.3",
   "description": "",
   "fileApi": "https://xanyin-dus.github.io/He-1.20.1-fabric",
   "files": [
@@ -11,7 +11,7 @@
     },
     {
       "path": "config/bettervillage_1.properties",
-      "hash": "4ecf95655523a8110fc98db7d220cd37e487be99"
+      "hash": "019e25fa6db99df9256e0b9f97d854f30eb39613"
     },
     {
       "path": "config/carryon-client.json",
@@ -51,7 +51,7 @@
     },
     {
       "path": "config/fabric/indigo-renderer.properties",
-      "hash": "2da0b7418dd4046c1b2732144bf9618ca87e2bd8"
+      "hash": "9c51921267972086a5de9db2783a4f631d28e5de"
     },
     {
       "path": "config/farmersdelight-client.toml",
@@ -103,7 +103,7 @@
     },
     {
       "path": "config/iris.properties",
-      "hash": "25dfeb74dd2d0dfbd8e79da10fa84fbb83c6b00c"
+      "hash": "ebb81a9720ab9786a52bc0518fa50c13f4173432"
     },
     {
       "path": "config/ironchests/chests/barrels/copper.json",
@@ -167,7 +167,7 @@
     },
     {
       "path": "config/ironchests/defaults.properties",
-      "hash": "05fc382352367a24d100fbd058a52db13cad7725"
+      "hash": "7fc2c5f5c075409410c592ad87f8a82c08f57942"
     },
     {
       "path": "config/ironchests/upgrade_types/copper.json",
@@ -219,7 +219,7 @@
     },
     {
       "path": "config/jade/usernamecache.json",
-      "hash": "a374f7780e69e001bec78e3d630bfa0c25e08e87"
+      "hash": "e166918d546db1a7ef935d330ef3af79d6fb64ee"
     },
     {
       "path": "config/jei/blacklist.cfg",
@@ -247,7 +247,7 @@
     },
     {
       "path": "config/libraryferret_1.properties",
-      "hash": "31298387603e9d908ed69eca08aca0b70955a698"
+      "hash": "8b21df0fedacc33acab94e2e03ff2c66f66516fb"
     },
     {
       "path": "config/lithium.properties",
@@ -819,7 +819,7 @@
     },
     {
       "path": "config/sodium-options.json",
-      "hash": "80347d5c8759ff18d8d0af35b0ad9719f8768926"
+      "hash": "acb8be523aaa37304bf6746dc5bbc17758a98b14"
     },
     {
       "path": "config/styled-sidebars/config.json",
@@ -899,7 +899,7 @@
     },
     {
       "path": "config/xaero/world-map/profiles/default.cfg",
-      "hash": "2f1680b1a14bf8cc756c5911c9b9f90e119a365e"
+      "hash": "8b20886be3bc029c34be16038069fa52aca9234a"
     },
     {
       "path": "config/xaero/world-map/server_profiles/default.cfg",
@@ -1054,8 +1054,8 @@
       "hash": "914de9f0ba4474c91b97feb38ec2e4e119c755ad"
     },
     {
-      "path": "mods/priceflow-2.1.0.jar",
-      "hash": "e576c60f3976ad6526fe5a14c60a070d202ee968"
+      "path": "mods/priceflow-2.3.0.jar",
+      "hash": "81ca9440b15431b13f5c5dbacfefd9e282e93ad9"
     },
     {
       "path": "mods/resourcefullib-fabric-1.20.1-2.1.29.jar",
