@@ -1,7 +1,7 @@
 {
   "name": "HE-1.20.1-Fabric",
   "author": "SoggySailor",
-  "version": "2.3",
+  "version": "2.3.2",
   "description": "",
   "fileApi": "https://xanyin-dus.github.io/He-1.20.1-fabric",
   "files": [
@@ -11,7 +11,7 @@
     },
     {
       "path": "config/bettervillage_1.properties",
-      "hash": "019e25fa6db99df9256e0b9f97d854f30eb39613"
+      "hash": "390ca354c0ae8b5a4ccb0a877aec07aed3b88c76"
     },
     {
       "path": "config/carryon-client.json",
@@ -51,7 +51,7 @@
     },
     {
       "path": "config/fabric/indigo-renderer.properties",
-      "hash": "9c51921267972086a5de9db2783a4f631d28e5de"
+      "hash": "76603c30b6dbe0f03842122ea59654b682c80ca1"
     },
     {
       "path": "config/farmersdelight-client.toml",
@@ -103,7 +103,7 @@
     },
     {
       "path": "config/iris.properties",
-      "hash": "ebb81a9720ab9786a52bc0518fa50c13f4173432"
+      "hash": "15ecd83573f6ee36f119ecc33416440927f4ac9b"
     },
     {
       "path": "config/ironchests/chests/barrels/copper.json",
@@ -167,7 +167,7 @@
     },
     {
       "path": "config/ironchests/defaults.properties",
-      "hash": "7fc2c5f5c075409410c592ad87f8a82c08f57942"
+      "hash": "b74a4e038111fd7f6d090ca4b87f5102d373434b"
     },
     {
       "path": "config/ironchests/upgrade_types/copper.json",
@@ -219,7 +219,7 @@
     },
     {
       "path": "config/jade/usernamecache.json",
-      "hash": "e166918d546db1a7ef935d330ef3af79d6fb64ee"
+      "hash": "6f5d62483634725c87848b50b0db7cbbea767a8f"
     },
     {
       "path": "config/jei/blacklist.cfg",
@@ -247,7 +247,7 @@
     },
     {
       "path": "config/libraryferret_1.properties",
-      "hash": "8b21df0fedacc33acab94e2e03ff2c66f66516fb"
+      "hash": "d8cc54a06ca92e2d7606c486ea57730843e402d8"
     },
     {
       "path": "config/lithium.properties",
@@ -807,7 +807,7 @@
     },
     {
       "path": "config/priceflow/state.json",
-      "hash": "0bc81b2f81d1d13d70d62e4921e74ae5fd306c45"
+      "hash": "f89443508e60bca5f12adb9b03794b71309634a6"
     },
     {
       "path": "config/sodium-fingerprint.json",
@@ -1054,8 +1054,8 @@
       "hash": "914de9f0ba4474c91b97feb38ec2e4e119c755ad"
     },
     {
-      "path": "mods/priceflow-2.3.0.jar",
-      "hash": "81ca9440b15431b13f5c5dbacfefd9e282e93ad9"
+      "path": "mods/priceflow-2.3.2.jar",
+      "hash": "7e02b938de45843bfebc5498f2cf491d99c3c5d8"
     },
     {
       "path": "mods/resourcefullib-fabric-1.20.1-2.1.29.jar",
