@@ -1,7 +1,7 @@
 {
   "name": "HE-1.20.1-Fabric",
   "author": "SoggySailor",
-  "version": "2.3.2",
+  "version": "2.3.4",
   "description": "",
   "fileApi": "https://xanyin-dus.github.io/He-1.20.1-fabric",
   "files": [
@@ -11,7 +11,7 @@
     },
     {
       "path": "config/bettervillage_1.properties",
-      "hash": "390ca354c0ae8b5a4ccb0a877aec07aed3b88c76"
+      "hash": "1fb7723e6831f8304936c1977d94c75f740ec063"
     },
     {
       "path": "config/carryon-client.json",
@@ -51,7 +51,7 @@
     },
     {
       "path": "config/fabric/indigo-renderer.properties",
-      "hash": "76603c30b6dbe0f03842122ea59654b682c80ca1"
+      "hash": "7b99ce9543f60bd8af457e100af4699a00be040b"
     },
     {
       "path": "config/farmersdelight-client.toml",
@@ -103,7 +103,7 @@
     },
     {
       "path": "config/iris.properties",
-      "hash": "15ecd83573f6ee36f119ecc33416440927f4ac9b"
+      "hash": "16f148916fceb28a08e3fdfa42bdecbbc91a49f7"
     },
     {
       "path": "config/ironchests/chests/barrels/copper.json",
@@ -167,7 +167,7 @@
     },
     {
       "path": "config/ironchests/defaults.properties",
-      "hash": "b74a4e038111fd7f6d090ca4b87f5102d373434b"
+      "hash": "eb3279fd6ece0997a7003fb1713408fa6563ed86"
     },
     {
       "path": "config/ironchests/upgrade_types/copper.json",
@@ -247,7 +247,7 @@
     },
     {
       "path": "config/libraryferret_1.properties",
-      "hash": "d8cc54a06ca92e2d7606c486ea57730843e402d8"
+      "hash": "e5cde022fb4d0c6545e2f22dbed980a7fb415c0e"
     },
     {
       "path": "config/lithium.properties",
@@ -1054,8 +1054,8 @@
       "hash": "914de9f0ba4474c91b97feb38ec2e4e119c755ad"
     },
     {
-      "path": "mods/priceflow-2.3.2.jar",
-      "hash": "7e02b938de45843bfebc5498f2cf491d99c3c5d8"
+      "path": "mods/priceflow-2.3.4.jar",
+      "hash": "58a4a232eaba11319ff94ecf19b5be7ece8c740a"
     },
     {
       "path": "mods/resourcefullib-fabric-1.20.1-2.1.29.jar",
