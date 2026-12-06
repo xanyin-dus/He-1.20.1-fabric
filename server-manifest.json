@@ -1,7 +1,7 @@
 {
   "name": "HE-1.20.1-Fabric",
   "author": "SoggySailor",
-  "version": "2.3.4",
+  "version": "2.3.5",
   "description": "",
   "fileApi": "https://xanyin-dus.github.io/He-1.20.1-fabric",
   "files": [
@@ -11,7 +11,7 @@
     },
     {
       "path": "config/bettervillage_1.properties",
-      "hash": "1fb7723e6831f8304936c1977d94c75f740ec063"
+      "hash": "a820337ce06aae8dc1cdf6e8a4dbcc67f8d038b4"
     },
     {
       "path": "config/carryon-client.json",
@@ -51,7 +51,7 @@
     },
     {
       "path": "config/fabric/indigo-renderer.properties",
-      "hash": "7b99ce9543f60bd8af457e100af4699a00be040b"
+      "hash": "1d6af04e837287200da01fc5c8ffc8d14c01fa75"
     },
     {
       "path": "config/farmersdelight-client.toml",
@@ -78,8 +78,12 @@
       "hash": "58b81b870399a90daad1a3249c68c2d5bd18abf9"
     },
     {
+      "path": "config/inventoryprofilesnext/play.simpfun.cn\u002629431/prev-villager-trading-config.json",
+      "hash": "cb8d0730abd78c36c826a4dcdddca4ecd4be12f1"
+    },
+    {
       "path": "config/inventoryprofilesnext/play.simpfun.cn\u002629431/villager-trading-config.json",
-      "hash": "e2593acfcb9d84fa2c050b145242d28cc28fb25f"
+      "hash": "cb8d0730abd78c36c826a4dcdddca4ecd4be12f1"
     },
     {
       "path": "config/inventoryprofilesnext/play.simpfun.cn\u002636405/lockSlots.txt",
@@ -103,7 +107,7 @@
     },
     {
       "path": "config/iris.properties",
-      "hash": "16f148916fceb28a08e3fdfa42bdecbbc91a49f7"
+      "hash": "b221043897a6cb9be455d07f808619156e39929f"
     },
     {
       "path": "config/ironchests/chests/barrels/copper.json",
@@ -167,7 +171,7 @@
     },
     {
       "path": "config/ironchests/defaults.properties",
-      "hash": "eb3279fd6ece0997a7003fb1713408fa6563ed86"
+      "hash": "6db4d9c7796088b1a575a269a04345661d3683b4"
     },
     {
       "path": "config/ironchests/upgrade_types/copper.json",
@@ -219,7 +223,7 @@
     },
     {
       "path": "config/jade/usernamecache.json",
-      "hash": "6f5d62483634725c87848b50b0db7cbbea767a8f"
+      "hash": "fe635347347d4b16eaf953b6a0e496c38b2d8d91"
     },
     {
       "path": "config/jei/blacklist.cfg",
@@ -247,11 +251,35 @@
     },
     {
       "path": "config/libraryferret_1.properties",
-      "hash": "e5cde022fb4d0c6545e2f22dbed980a7fb415c0e"
+      "hash": "892c12e53cfcb3bc2c2229262775b0a6fa9192cc"
+    },
+    {
+      "path": "config/litematica/litematica_play.simpfun.cn_29431.json",
+      "hash": "af8ee9713b815975fe500bc58d13cd6424fb4895"
+    },
+    {
+      "path": "config/litematica/litematica_play.simpfun.cn_29431_dim_minecraft_overworld.json",
+      "hash": "1fb16d44a7ac2273a078a7f02033f8b57845bb98"
+    },
+    {
+      "path": "config/litematica/litematica_play.simpfun.cn_29431_dim_minecraft_the_end.json",
+      "hash": "1fb16d44a7ac2273a078a7f02033f8b57845bb98"
+    },
+    {
+      "path": "config/litematica/litematica_play.simpfun.cn_29431_dim_minecraft_the_nether.json",
+      "hash": "1fb16d44a7ac2273a078a7f02033f8b57845bb98"
+    },
+    {
+      "path": "config/litematica.json",
+      "hash": "90edd3c1cf575b7bcad14c3760d18443d3dab502"
     },
     {
       "path": "config/lithium.properties",
       "hash": "d4d30939d76f2e3e7ab2736e9649be0abcc310c0"
+    },
+    {
+      "path": "config/malilib.json",
+      "hash": "38d9e77318ca57d5161d2aa76f26e0263dfa7f0e"
     },
     {
       "path": "config/midnightlib.json",
@@ -807,7 +835,7 @@
     },
     {
       "path": "config/priceflow/state.json",
-      "hash": "f89443508e60bca5f12adb9b03794b71309634a6"
+      "hash": "bc44764722fa1a1cf363bbc38c71911766571688"
     },
     {
       "path": "config/sodium-fingerprint.json",
@@ -1018,8 +1046,16 @@
       "hash": "edb71f2def846f544db328a87a0478a99b98b5cb"
     },
     {
+      "path": "mods/litematica-fabric-1.20.1-0.15.4.jar",
+      "hash": "68bc88228d567ec0c56dd5d308d51c4cb5eab3ff"
+    },
+    {
       "path": "mods/lithium-fabric-mc1.20.1-0.11.4.jar",
       "hash": "048227ed60a3005cf9fa55880dfe0cf20b0ba680"
+    },
+    {
+      "path": "mods/malilib-fabric-1.20.1-0.16.3.jar",
+      "hash": "94d4dd8a82e493d956b423019134d8c48ee737be"
     },
     {
       "path": "mods/midnightlib-fabric-1.9.3+1.20.1.jar",
@@ -1054,6 +1090,10 @@
       "hash": "914de9f0ba4474c91b97feb38ec2e4e119c755ad"
     },
     {
+      "path": "mods/Patchouli-1.20.1-85-FABRIC.jar",
+      "hash": "0a77a88d465f4b14c376cbafa5c393507a97fe21"
+    },
+    {
       "path": "mods/priceflow-2.3.4.jar",
       "hash": "58a4a232eaba11319ff94ecf19b5be7ece8c740a"
     },
@@ -1072,6 +1112,10 @@
     {
       "path": "mods/styled-sidebars-1.1.0+1.20.jar",
       "hash": "e3d154730d399c8dbf8da695005df94d474132af"
+    },
+    {
+      "path": "mods/Ultramarine-0.5.1-snapshot.jar",
+      "hash": "20d9434bc7860cddb23132b1fff13b2b9af95318"
     },
     {
       "path": "mods/waystones-fabric-1.20.1-14.1.21.jar",
