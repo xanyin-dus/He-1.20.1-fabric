@@ -1,0 +1,12 @@
+{
+  "modEnabled": true,
+  "holdThresholdMs": 200,
+  "soundEnabled": true,
+  "mouseReposition": true,
+  "hotbarPriorityEnabled": false,
+  "guiSwapEnabled": false,
+  "emptySlotSwapEnabled": false,
+  "rowSwapEnabled": true,
+  "toastEnabled": true,
+  "debug": false
+}

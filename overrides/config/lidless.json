@@ -1,0 +1,14 @@
+{
+  "peek": true,
+  "requireSneak": false,
+  "remember": true,
+  "compact": true,
+  "tooltipPreview": true,
+  "searchBox": true,
+  "sortButtons": true,
+  "middleClickSort": true,
+  "sortOrder": "CATEGORY",
+  "rows": 3,
+  "xPosition": 100,
+  "yPosition": 50
+}

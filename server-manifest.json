@@ -1,7 +1,7 @@
 {
   "name": "HE-1.20.1-Fabric",
   "author": "SoggySailor",
-  "version": "2.3.5",
+  "version": "2.3.6",
   "description": "",
   "fileApi": "https://xanyin-dus.github.io/He-1.20.1-fabric",
   "files": [
@@ -11,7 +11,15 @@
     },
     {
       "path": "config/bettervillage_1.properties",
-      "hash": "a820337ce06aae8dc1cdf6e8a4dbcc67f8d038b4"
+      "hash": "60711fe79f8dfd3783a311ecc2d00486fd7b6782"
+    },
+    {
+      "path": "config/bigpony.json",
+      "hash": "c238a0c678ed41a183921fdbc5574168f137facd"
+    },
+    {
+      "path": "config/cardinal-components-api.properties",
+      "hash": "fa888bcbf7e935bdae5567d26ffad1ac2f93b35c"
     },
     {
       "path": "config/carryon-client.json",
@@ -34,6 +42,10 @@
       "hash": "962b8fbc4f2e6dd6ae7f3c4074281276e3c332ed"
     },
     {
+      "path": "config/comforts-server.toml",
+      "hash": "cd6ccfbefbebe7261153aec8e0b042c1947f5872"
+    },
+    {
       "path": "config/cullleaves.json",
       "hash": "e23354e548653ad779a519da30f6e3a25fe0ce3d"
     },
@@ -51,7 +63,7 @@
     },
     {
       "path": "config/fabric/indigo-renderer.properties",
-      "hash": "1d6af04e837287200da01fc5c8ffc8d14c01fa75"
+      "hash": "f6730748dc37364ca6e0cbb9f7da63170f127128"
     },
     {
       "path": "config/farmersdelight-client.toml",
@@ -68,6 +80,18 @@
     {
       "path": "config/forgeconfigapiport.toml",
       "hash": "55e5f6d3e9f7fcbc87df5dab701aaec1ac7fc374"
+    },
+    {
+      "path": "config/hdskins.json",
+      "hash": "df56afcf1a865706609dde016745931437c4b385"
+    },
+    {
+      "path": "config/inventoryprofilesnext/9666.uno\u002629431/prev-villager-trading-config.json",
+      "hash": "43c1eac869bda7194d55708f770c7ff3a5e42d38"
+    },
+    {
+      "path": "config/inventoryprofilesnext/9666.uno\u002629431/villager-trading-config.json",
+      "hash": "43c1eac869bda7194d55708f770c7ff3a5e42d38"
     },
     {
       "path": "config/inventoryprofilesnext/integrationHints/exampleIntegrationHints.json",
@@ -107,7 +131,7 @@
     },
     {
       "path": "config/iris.properties",
-      "hash": "b221043897a6cb9be455d07f808619156e39929f"
+      "hash": "cb325fa556cd5966c16c8619371555a49576318c"
     },
     {
       "path": "config/ironchests/chests/barrels/copper.json",
@@ -171,7 +195,7 @@
     },
     {
       "path": "config/ironchests/defaults.properties",
-      "hash": "6db4d9c7796088b1a575a269a04345661d3683b4"
+      "hash": "94e06e0361442189396eb8e8c71ba88ec537b92b"
     },
     {
       "path": "config/ironchests/upgrade_types/copper.json",
@@ -215,15 +239,19 @@
     },
     {
       "path": "config/jade/plugins.json",
-      "hash": "34748e8cb607c9e38f8d9443038d551184ce1bf3"
+      "hash": "e2f93c24c2f972476da17ad25ab892554ed0e36a"
     },
     {
       "path": "config/jade/sort-order.json",
-      "hash": "352be3a8e2e610011d988ad246e17cb3d317b00a"
+      "hash": "0d7815e185f637290ceb4a077d2dc9771556aeaf"
     },
     {
       "path": "config/jade/usernamecache.json",
-      "hash": "fe635347347d4b16eaf953b6a0e496c38b2d8d91"
+      "hash": "131d03abc51ed403bd889f6e9543717dd15be0f2"
+    },
+    {
+      "path": "config/jecharacters.json",
+      "hash": "3a6b53b80a85fd34a75b26383433a6b092ea3530"
     },
     {
       "path": "config/jei/blacklist.cfg",
@@ -247,11 +275,35 @@
     },
     {
       "path": "config/jei/recipe-category-sort-order.ini",
-      "hash": "7f92cdf8c2af2b0376dfc5d29d794f8e78a99a7f"
+      "hash": "44922f2363ec4f2e64542f6d5f1f55be7874c43e"
     },
     {
       "path": "config/libraryferret_1.properties",
-      "hash": "892c12e53cfcb3bc2c2229262775b0a6fa9192cc"
+      "hash": "247d7c6ea85788c41faca91254c26fcad5b11cd2"
+    },
+    {
+      "path": "config/lidless/memory/9666.uno_29431.json",
+      "hash": "a864b235aa639108214b3015a7ec1f50b7ed0003"
+    },
+    {
+      "path": "config/lidless.json",
+      "hash": "b55e47fdb9e083517f0ae91140d89ba2581829c3"
+    },
+    {
+      "path": "config/litematica/litematica_9666.uno_29431.json",
+      "hash": "af8ee9713b815975fe500bc58d13cd6424fb4895"
+    },
+    {
+      "path": "config/litematica/litematica_9666.uno_29431_dim_minecraft_overworld.json",
+      "hash": "1fb16d44a7ac2273a078a7f02033f8b57845bb98"
+    },
+    {
+      "path": "config/litematica/litematica_9666.uno_29431_dim_minecraft_the_end.json",
+      "hash": "1fb16d44a7ac2273a078a7f02033f8b57845bb98"
+    },
+    {
+      "path": "config/litematica/litematica_9666.uno_29431_dim_minecraft_the_nether.json",
+      "hash": "1fb16d44a7ac2273a078a7f02033f8b57845bb98"
     },
     {
       "path": "config/litematica/litematica_play.simpfun.cn_29431.json",
@@ -284,6 +336,10 @@
     {
       "path": "config/midnightlib.json",
       "hash": "9a5bd042eb352a8d2fb2f946bba8d31d463abd37"
+    },
+    {
+      "path": "config/minelp.json",
+      "hash": "9e759c6f85f27651d12ff0f780416c248d302137"
     },
     {
       "path": "config/modmenu.json",
@@ -830,12 +886,44 @@
       "hash": "4ac63642a5fa052ca43948bc03875da47a7c0f47"
     },
     {
+      "path": "config/patchouli.json5",
+      "hash": "e6a9fa78caf5c69c898dca6a16d0e6f403fe3abf"
+    },
+    {
+      "path": "config/polymer/client.json",
+      "hash": "1cb304369253cb89c616749e6f790baf69c9941e"
+    },
+    {
+      "path": "config/polymer/common.json",
+      "hash": "c517728a201c9289d39d268f293b5c4679d6175d"
+    },
+    {
+      "path": "config/polymer/resource-pack.json",
+      "hash": "c7cc52b6ad2df3088db6c0b6ec47b4a703a71607"
+    },
+    {
+      "path": "config/polymer/server.json",
+      "hash": "3bc48fb3682f04cf0345645fe4f56d2a92e3d643"
+    },
+    {
+      "path": "config/presencefootsteps/updater.json",
+      "hash": "75c10c3afddf1b1665036da06cd9c74d2ae84007"
+    },
+    {
+      "path": "config/presencefootsteps/userconfig.json",
+      "hash": "bebcca57e51dae13396fc62d0620638ae3eb1ffa"
+    },
+    {
       "path": "config/priceflow/config.json",
       "hash": "33a9cee1e33a4564bd88e99f912314d8b8390309"
     },
     {
       "path": "config/priceflow/state.json",
-      "hash": "bc44764722fa1a1cf363bbc38c71911766571688"
+      "hash": "0d8e6a1562ddd4d02d1f190d8c77e53382d7b2c8"
+    },
+    {
+      "path": "config/skinlayers.json",
+      "hash": "9552e0366319f47881639dbcb36713bbfad98a58"
     },
     {
       "path": "config/sodium-fingerprint.json",
@@ -868,6 +956,26 @@
     {
       "path": "config/styled-sidebars/styles/scrolling.json",
       "hash": "1920bd1fc944b4559e0ffa0e29219e0f299956de"
+    },
+    {
+      "path": "config/susinstantswap.json",
+      "hash": "b160d092973fe8028d8495791a38f3da2b17df34"
+    },
+    {
+      "path": "config/transition.json",
+      "hash": "8b50cd4b9956dc3443acd38e47f80e23ff7712f5"
+    },
+    {
+      "path": "config/trashslot-common.toml",
+      "hash": "53e131b29740881ce261b299002143ba24ec9ef5"
+    },
+    {
+      "path": "config/travelersbackpack.json5",
+      "hash": "767e590abdfcac0f714ca37a9ad4e8e7db3a4f84"
+    },
+    {
+      "path": "config/trender.json",
+      "hash": "8b2dd1fd2ca9c7dc83354cd2c649c486864cea76"
     },
     {
       "path": "config/waystones-common.toml",
@@ -962,6 +1070,14 @@
       "hash": "e8396768af26a6f79cae9d05ddc6bce9f2944306"
     },
     {
+      "path": "mods/bigpony-1.11.2+1.20.1.jar",
+      "hash": "7b7d27be87f90776eab16540319ac876d32f62b0"
+    },
+    {
+      "path": "mods/cardinal-components-api-5.2.3.jar",
+      "hash": "d0d687d8fc3f367bf696fa0059bccdf0591c51f4"
+    },
+    {
       "path": "mods/carryon-fabric-1.20.1-2.1.2.7.jar",
       "hash": "8f3858977becfbc26f67f4a5579881e15e07d69d"
     },
@@ -978,12 +1094,20 @@
       "hash": "d5fe84a0cc9ed5c7290a76ba570e1f8716afecab"
     },
     {
+      "path": "mods/comforts-fabric-6.4.0+1.20.1.jar",
+      "hash": "96c1b52fa6dcff140b56e17ce980d2a5c528fad2"
+    },
+    {
       "path": "mods/cullleaves-fabric-4.1.1+1.20.1.jar",
       "hash": "f5661248d43457f88b59da54f5e550aeb8f873b7"
     },
     {
       "path": "mods/dynamiclights-v1.9.3-mc1.17-26.2.9-mod.jar",
       "hash": "4194919ace5fa7764af6f8f0f85500f664e5f0bd"
+    },
+    {
+      "path": "mods/eating-animation-1.20+1.9.61.jar",
+      "hash": "d5a8909b0b864eb1a7a2d62368932d264eb60317"
     },
     {
       "path": "mods/emi-1.1.24+1.20.1+fabric.jar",
@@ -1018,6 +1142,18 @@
       "hash": "b2b64b9ccf815347d117fe20da8ad49c8aaebbad"
     },
     {
+      "path": "mods/graves-3.0.3+1.20.1.jar",
+      "hash": "d0bb93a9ad7a3c41ce3bc46e5f2eed8741b7b598"
+    },
+    {
+      "path": "mods/hdskins-6.10.6+1.20.1.jar",
+      "hash": "1a590271bece503f3916eb2c030d699933aa9391"
+    },
+    {
+      "path": "mods/HMI 4.2.5H1 1.20.1 - 1.20.4.jar",
+      "hash": "1d13537e2c3d1649b91cfef550d70747a453b195"
+    },
+    {
       "path": "mods/InventoryProfilesNext-fabric-1.20-1.10.20.jar",
       "hash": "e45676c4193d69b0eb0ebdb7881a6daeb36a9b5e"
     },
@@ -1034,6 +1170,10 @@
       "hash": "cf46f3ddc2a5b9751750671da26b48b20e93836b"
     },
     {
+      "path": "mods/jecharacters-1.20.1-fabric-4.6.12.jar",
+      "hash": "aef5655f2823706f981bef6cd1d8a84e69dd5cfc"
+    },
+    {
       "path": "mods/jei-1.20.1-fabric-15.20.0.130.jar",
       "hash": "3a39a843fba06b51f56094750770503f613a2731"
     },
@@ -1044,6 +1184,10 @@
     {
       "path": "mods/libraryferret-fabric-1.20.1-4.0.0.jar",
       "hash": "edb71f2def846f544db328a87a0478a99b98b5cb"
+    },
+    {
+      "path": "mods/lidless-0.2.2+mc1.20-1.20.1.jar",
+      "hash": "33f28dd7344a6fc8407cb6d0926f92adfb78e19d"
     },
     {
       "path": "mods/litematica-fabric-1.20.1-0.15.4.jar",
@@ -1094,6 +1238,14 @@
       "hash": "0a77a88d465f4b14c376cbafa5c393507a97fe21"
     },
     {
+      "path": "mods/polymer-bundled-0.5.20+1.20.1.jar",
+      "hash": "ffb08df320847363b913dca539be68d3671f6ff9"
+    },
+    {
+      "path": "mods/PresenceFootsteps-1.10.1+1.20.1.jar",
+      "hash": "8f88195dea52509564fabc3dfac966b09290d905"
+    },
+    {
       "path": "mods/priceflow-2.3.4.jar",
       "hash": "58a4a232eaba11319ff94ecf19b5be7ece8c740a"
     },
@@ -1102,8 +1254,16 @@
       "hash": "e1d85a3100c2f3683a65dca20518e3914d82b0f0"
     },
     {
+      "path": "mods/shulkerboxtooltip-fabric-4.0.4+1.20.1.jar",
+      "hash": "40b822aeed9de6aec3c872af9be2ba17b3867482"
+    },
+    {
       "path": "mods/silk-all-1.10.1.jar",
       "hash": "db808d34e1a41e0216c3df6b612a4f6c604757a6"
+    },
+    {
+      "path": "mods/skinlayers3d-fabric-1.12.0-mc1.20.1.jar",
+      "hash": "cb1ea69fb1a6d293205c491062b296db790cc09a"
     },
     {
       "path": "mods/sodium-fabric-0.5.13+mc1.20.1.jar",
@@ -1112,6 +1272,22 @@
     {
       "path": "mods/styled-sidebars-1.1.0+1.20.jar",
       "hash": "e3d154730d399c8dbf8da695005df94d474132af"
+    },
+    {
+      "path": "mods/Sus_InstantSwap-3.0.0-Fabric1.20.1.jar",
+      "hash": "cc2023ecfcffa78cf81ae731db25d36152ebb7bb"
+    },
+    {
+      "path": "mods/trashslot-fabric-1.20.1-15.1.5.jar",
+      "hash": "2d974e659ddb6faff4bd9d58a4712d56d001aa92"
+    },
+    {
+      "path": "mods/travelersbackpack-fabric-1.20.1-9.1.56.jar",
+      "hash": "df14cc4a7ef920478c286f4e9fa6c270aa75b71f"
+    },
+    {
+      "path": "mods/trinkets-3.7.2.jar",
+      "hash": "d58cc8759587f03f320f188972ca66baa788d008"
     },
     {
       "path": "mods/Ultramarine-0.5.1-snapshot.jar",
@@ -1136,6 +1312,10 @@
     {
       "path": "mods/zoomify-2.15.2+1.20.1.jar",
       "hash": "38037defa483b7ee92a979313faf10f27d129174"
+    },
+    {
+      "path": "servers.dat",
+      "hash": "936abb7ebf3f81452d2cfee74def45e3e84d933f"
     }
   ],
   "addons": [
